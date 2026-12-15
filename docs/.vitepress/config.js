@@ -4,17 +4,22 @@ import path from 'path'
 import { fileURLToPath } from 'url'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
-const DEFAULT_MANIFEST_PATH = path.resolve(__dirname, '../../../build-data/manifest.json')
+const DEFAULT_DATA_DIR = path.resolve(__dirname, '../../../build-data')
 
-// 从合并后的 manifest.json 读取课程信息（默认读取项目根目录 build-data/，可用 CONTENT_MANIFEST_PATH 覆盖）
+function getStateIndexPath() {
+  if (process.env.CONTENT_INDEX_PATH) return path.resolve(process.env.CONTENT_INDEX_PATH)
+  const dataDir = path.resolve(process.env.BUILD_DATA_DIR || DEFAULT_DATA_DIR)
+  return path.join(dataDir, 'state', 'index.json')
+}
+
+// 从 build-data/state/index.json 读取课程索引（课程文件树在 courses/<slug>.json 中）
 function readCourseInfo() {
-  const manifestPath = path.resolve(process.env.CONTENT_MANIFEST_PATH || DEFAULT_MANIFEST_PATH)
+  const indexPath = getStateIndexPath()
   try {
-    const data = fs.readFileSync(manifestPath, 'utf8')
-    const manifest = JSON.parse(data)
-    // 从 manifest.courses 提取课程元数据，保持与原来 course-info.json 兼容的格式
+    const data = fs.readFileSync(indexPath, 'utf8')
+    const index = JSON.parse(data)
     const courseInfo = {}
-    for (const [courseSlug, courseData] of Object.entries(manifest.courses || {})) {
+    for (const [courseSlug, courseData] of Object.entries(index.courses || {})) {
       courseInfo[courseSlug] = {
         title: courseData.name || courseSlug.replace(/-/g, ' '),
         code: courseData.code || '',
@@ -24,7 +29,7 @@ function readCourseInfo() {
     }
     return courseInfo
   } catch (error) {
-    console.error('Error reading manifest.json:', error)
+    console.error('Error reading state index.json:', error)
     return {}
   }
 }

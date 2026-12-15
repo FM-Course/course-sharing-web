@@ -6,7 +6,39 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const FRONTEND_ROOT = path.resolve(__dirname, '..');
 const DOCS_DIR = path.join(FRONTEND_ROOT, 'docs');
-const DEFAULT_MANIFEST_PATH = path.resolve(FRONTEND_ROOT, '..', 'build-data', 'manifest.json');
+const DEFAULT_DATA_DIR = path.resolve(FRONTEND_ROOT, '..', 'build-data');
+
+function getDefaultIndexPath() {
+  if (process.env.CONTENT_INDEX_PATH) return path.resolve(process.env.CONTENT_INDEX_PATH)
+  const dataDir = path.resolve(process.env.BUILD_DATA_DIR || DEFAULT_DATA_DIR)
+  return path.join(dataDir, 'state', 'index.json')
+}
+
+/**
+ * 读取拆分后的 state 数据，并合并为页面生成脚本使用的内存结构。
+ */
+function loadSplitState(indexPath) {
+  const index = JSON.parse(fs.readFileSync(indexPath, 'utf8'))
+  const stateDir = path.dirname(indexPath)
+  const courses = {}
+
+  for (const [slug, meta] of Object.entries(index.courses || {})) {
+    const dataFile = meta.dataFile || `courses/${slug}.json`
+    const coursePath = path.resolve(stateDir, dataFile)
+    if (!fs.existsSync(coursePath)) {
+      throw new Error(`课程状态文件不存在: ${coursePath}`)
+    }
+    const courseData = JSON.parse(fs.readFileSync(coursePath, 'utf8'))
+    courses[slug] = {
+      ...meta,
+      ...courseData,
+      name: courseData.name || meta.name || slug.replace(/-/g, ' '),
+      comment: courseData.comment ?? meta.comment ?? ''
+    }
+  }
+
+  return { ...index, courses }
+}
 
 // 保留文件列表（不会被清理的非课程 .md 文件）
 const PRESERVED_FILES = new Set([
@@ -298,15 +330,17 @@ function cleanStaleCourseFiles(outputDir, manifest) {
  */
 function parseArgs(argv = process.argv.slice(2)) {
   const options = {
-    manifestPath: process.env.CONTENT_MANIFEST_PATH || DEFAULT_MANIFEST_PATH,
+    manifestPath: getDefaultIndexPath(),
     outputDir: process.env.GENERATED_COURSES_DIR || path.join(DOCS_DIR, 'courses'),
     templatePath: path.join(DOCS_DIR, '.vitepress', 'templates', 'course_template.md')
   };
 
   for (let i = 0; i < argv.length; i++) {
     const arg = argv[i];
-    if (arg === '--manifest' && i + 1 < argv.length) {
+    if ((arg === '--manifest' || arg === '--index') && i + 1 < argv.length) {
       options.manifestPath = path.resolve(argv[++i]);
+    } else if (arg === '--data-dir' && i + 1 < argv.length) {
+      options.manifestPath = path.join(path.resolve(argv[++i]), 'state', 'index.json');
     } else if (arg === '--output-dir' && i + 1 < argv.length) {
       options.outputDir = path.resolve(argv[++i]);
     }
@@ -325,12 +359,12 @@ async function main(options = parseArgs()) {
   console.log('Starting generation process...');
 
   const { manifestPath, outputDir, templatePath } = options;
-  console.log(`Manifest: ${manifestPath}`);
+  console.log(`State index: ${manifestPath}`);
   console.log(`课程页面输出目录: ${outputDir}`);
 
   if (!fs.existsSync(manifestPath)) {
-    console.error(`Manifest 不存在: ${manifestPath}`);
-    console.error('请先在项目根目录运行 npm run content:scan，或通过 CONTENT_MANIFEST_PATH / --manifest 指定 manifest.json');
+    console.error(`State index 不存在: ${manifestPath}`);
+    console.error('请先在项目根目录运行 npm run content:scan，或通过 BUILD_DATA_DIR / CONTENT_INDEX_PATH / --manifest 指定路径');
     process.exit(1);
   }
 
@@ -339,9 +373,9 @@ async function main(options = parseArgs()) {
   }
 
   try {
-    // 1. 读取合并后的 manifest.json（含文件树 + 课程元数据）
-    console.log('Reading manifest.json...');
-    const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
+    // 1. 读取拆分的 state（index + 单课程 JSON）
+    console.log('Reading state index and course files...');
+    const manifest = loadSplitState(manifestPath);
 
     // 2. 为每个课程生成目录结构
     console.log('Generating directory structure...');
@@ -362,7 +396,7 @@ async function main(options = parseArgs()) {
     writeMarkdown(structureList, outputDir, templatePath, manifest);
 
     // 4. 从 manifest 读取课程元数据
-    console.log('Reading course metadata from manifest...');
+    console.log('Reading course metadata from state...');
     const { allCourses, coursesByCategory } = readCourseMetadata(manifest);
 
     // 5. 生成课程列表页面
@@ -379,7 +413,7 @@ async function main(options = parseArgs()) {
 
     console.log(`\nGeneration completed successfully!`);
     console.log(`- Generated ${structureList.length} course pages from template`);
-    console.log(`- Processed ${allCourses.length} courses from manifest`);
+    console.log(`- Processed ${allCourses.length} courses from state`);
     console.log(`- Generated courses list page: ${path.join(outputDir, 'index.md')}`);
     console.log(`- Generated category index page: ${path.join(outputDir, 'categories.md')}`);
 
@@ -395,6 +429,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
 
 export {
   parseArgs,
+  loadSplitState,
   manifestToJson,
   buildTreeNodes,
   writeMarkdown,

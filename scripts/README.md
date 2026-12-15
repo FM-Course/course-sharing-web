@@ -4,7 +4,7 @@
 
 ### `generate-structure.js`
 前端页面生成脚本，负责：
-1. 读取外部 `manifest.json`（默认 `../build-data/manifest.json`，可通过 `CONTENT_MANIFEST_PATH` 环境变量或 `--manifest` 参数指定）
+1. 读取外部拆分状态：`../build-data/state/index.json` + `../build-data/state/courses/*.json`（可通过 `BUILD_DATA_DIR`、`CONTENT_INDEX_PATH` 或 `--manifest` 指定）
 2. 使用 `docs/.vitepress/templates/course_template.md` 模板生成每门课程页面（`docs/courses/<Course>.md`）
 3. 生成课程列表页 `docs/courses/index.md`
 4. 生成分类索引页 `docs/courses/categories.md`
@@ -44,7 +44,7 @@ frontend/
 
 ## 数据源
 
-- **`../build-data/manifest.json`**（项目根目录，不进入 git）
+- **`../build-data/state/index.json` 与 `../build-data/state/courses/*.json`**（项目根目录，不进入 git）
   - 由根目录 `npm run content:scan`（`update/scripts/update-frontend-info.js`）生成
   - 包含课程文件树（含文件大小、预打包信息）与课程元数据（title/name、code、category、rank、comment）
   - 前端生成的 `docs/courses/*.md` 已被 `.gitignore` 忽略，不再进入 git 仓库

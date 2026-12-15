@@ -59,10 +59,10 @@ Download URLs use relative paths (`/file/`, `/folder/`) resolved by Nginx to the
   - ZIP folder downloads
 
 ### Build Script
-- **`scripts/generate-structure.js`**: Generates course pages, `docs/courses/index.md`, and `docs/courses/categories.md` from external `manifest.json` (default `../build-data/manifest.json`, override with `CONTENT_MANIFEST_PATH` / `--manifest`)
+- **`scripts/generate-structure.js`**: Generates course pages, `docs/courses/index.md`, and `docs/courses/categories.md` from split state (`../build-data/state/index.json` + `courses/*.json`; override with `BUILD_DATA_DIR` / `CONTENT_INDEX_PATH`)
 
 ### Data Files (External, not in git)
-- **`../build-data/manifest.json`** (项目根目录): course tree structure with file sizes and embedded course metadata (`name`, `code`, `category`, `rank`, `comment`, `prepackage`) under `manifest.courses`
+- **`../build-data/state/index.json`** + **`../build-data/state/courses/*.json`** (项目根目录): split build state — index contains course metadata, each course JSON contains file tree with file hashes
 - `docs/courses/*.md` (index、categories、课程页、选课攻略) 由 `generate-structure.js` 在构建/开发前自动生成，已加入 `.gitignore`，不进入前端 git 仓库
 - `docs/courses/images/` 为静态资源，保留在 git 中
 
@@ -93,7 +93,7 @@ To update course content or metadata:
 2. Run from the root directory:
    ```bash
    cd ~/CourseSharing
-   npm run content:scan          # regenerate build-data/manifest.json (tree + metadata)
+   npm run content:scan          # regenerate build-data/state/ (index + course JSONs)
    npm run content:prepackage    # regenerate prepacked ZIPs (requires zip command)
    cd frontend && npm run deploy # read build-data/manifest.json, generate pages, build
    ```
