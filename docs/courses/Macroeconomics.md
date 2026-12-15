@@ -12,7 +12,6 @@ editLink: false
 ::: tip 下载说明
 - 点击文件旁边的 **"下载"** 按钮下载单个文件
 - 点击文件夹旁边的 **"下载文件夹"** 按钮下载整个文件夹（ZIP格式）
-- CloudFlare 的云服务在国内可能访问不畅，建议搭配科学上网食用本项目
 :::
 
 <script setup>
@@ -27,65 +26,65 @@ const treeData = reactive([
       {
         "name": "quiz-one-1.jpg",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Macroeconomics/Exams-25spring/quiz-one-1.jpg",
+        "downloadUrl": "/file/Macroeconomics/Exams-25spring/quiz-one-1.jpg",
         "downloadText": "下载 quiz-one-1.jpg"
       },
       {
         "name": "quiz-one-2.jpg",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Macroeconomics/Exams-25spring/quiz-one-2.jpg",
+        "downloadUrl": "/file/Macroeconomics/Exams-25spring/quiz-one-2.jpg",
         "downloadText": "下载 quiz-one-2.jpg"
       },
       {
         "name": "quiz-two-1.jpg",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Macroeconomics/Exams-25spring/quiz-two-1.jpg",
+        "downloadUrl": "/file/Macroeconomics/Exams-25spring/quiz-two-1.jpg",
         "downloadText": "下载 quiz-two-1.jpg"
       },
       {
         "name": "quiz-two-2.jpg",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Macroeconomics/Exams-25spring/quiz-two-2.jpg",
+        "downloadUrl": "/file/Macroeconomics/Exams-25spring/quiz-two-2.jpg",
         "downloadText": "下载 quiz-two-2.jpg"
       },
       {
         "name": "Quiz+1_2025_Sol.docx",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Macroeconomics/Exams-25spring/Quiz%2B1_2025_Sol.docx",
+        "downloadUrl": "/file/Macroeconomics/Exams-25spring/Quiz%2B1_2025_Sol.docx",
         "downloadText": "下载 Quiz+1_2025_Sol.docx"
       },
       {
         "name": "Quiz+2_2025_Sol.docx",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Macroeconomics/Exams-25spring/Quiz%2B2_2025_Sol.docx",
+        "downloadUrl": "/file/Macroeconomics/Exams-25spring/Quiz%2B2_2025_Sol.docx",
         "downloadText": "下载 Quiz+2_2025_Sol.docx"
       },
       {
         "name": "test1.jpg",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Macroeconomics/Exams-25spring/test1.jpg",
+        "downloadUrl": "/file/Macroeconomics/Exams-25spring/test1.jpg",
         "downloadText": "下载 test1.jpg"
       },
       {
         "name": "test2.jpg",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Macroeconomics/Exams-25spring/test2.jpg",
+        "downloadUrl": "/file/Macroeconomics/Exams-25spring/test2.jpg",
         "downloadText": "下载 test2.jpg"
       },
       {
         "name": "test3.jpg",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Macroeconomics/Exams-25spring/test3.jpg",
+        "downloadUrl": "/file/Macroeconomics/Exams-25spring/test3.jpg",
         "downloadText": "下载 test3.jpg"
       },
       {
         "name": "test4.jpg",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Macroeconomics/Exams-25spring/test4.jpg",
+        "downloadUrl": "/file/Macroeconomics/Exams-25spring/test4.jpg",
         "downloadText": "下载 test4.jpg"
       }
     ],
-    "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Macroeconomics/Exams-25spring/",
+    "downloadUrl": "/folder/Macroeconomics/Exams-25spring",
     "downloadText": "下载整个 Exams-25spring 文件夹 (ZIP格式)"
   },
   {
@@ -96,144 +95,138 @@ const treeData = reactive([
       {
         "name": "Chapter-10-Exercises_Sol.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Macroeconomics/Exercise-2025spring/Chapter-10-Exercises_Sol.pdf",
+        "downloadUrl": "/file/Macroeconomics/Exercise-2025spring/Chapter-10-Exercises_Sol.pdf",
         "downloadText": "下载 Chapter-10-Exercises_Sol.pdf"
       },
       {
         "name": "Chapter-10-Exercises.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Macroeconomics/Exercise-2025spring/Chapter-10-Exercises.pdf",
+        "downloadUrl": "/file/Macroeconomics/Exercise-2025spring/Chapter-10-Exercises.pdf",
         "downloadText": "下载 Chapter-10-Exercises.pdf"
       },
       {
         "name": "Chapter-11-Exercises_Sol.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Macroeconomics/Exercise-2025spring/Chapter-11-Exercises_Sol.pdf",
+        "downloadUrl": "/file/Macroeconomics/Exercise-2025spring/Chapter-11-Exercises_Sol.pdf",
         "downloadText": "下载 Chapter-11-Exercises_Sol.pdf"
       },
       {
         "name": "Chapter-11-Exercises.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Macroeconomics/Exercise-2025spring/Chapter-11-Exercises.pdf",
+        "downloadUrl": "/file/Macroeconomics/Exercise-2025spring/Chapter-11-Exercises.pdf",
         "downloadText": "下载 Chapter-11-Exercises.pdf"
       },
       {
         "name": "Chapter-12-Exercises_Sol.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Macroeconomics/Exercise-2025spring/Chapter-12-Exercises_Sol.pdf",
+        "downloadUrl": "/file/Macroeconomics/Exercise-2025spring/Chapter-12-Exercises_Sol.pdf",
         "downloadText": "下载 Chapter-12-Exercises_Sol.pdf"
       },
       {
         "name": "Chapter-12-Exercises.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Macroeconomics/Exercise-2025spring/Chapter-12-Exercises.pdf",
+        "downloadUrl": "/file/Macroeconomics/Exercise-2025spring/Chapter-12-Exercises.pdf",
         "downloadText": "下载 Chapter-12-Exercises.pdf"
       },
       {
         "name": "Chapter-2-Exercises_Sol.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Macroeconomics/Exercise-2025spring/Chapter-2-Exercises_Sol.pdf",
+        "downloadUrl": "/file/Macroeconomics/Exercise-2025spring/Chapter-2-Exercises_Sol.pdf",
         "downloadText": "下载 Chapter-2-Exercises_Sol.pdf"
       },
       {
         "name": "Chapter-2-Exercises.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Macroeconomics/Exercise-2025spring/Chapter-2-Exercises.pdf",
+        "downloadUrl": "/file/Macroeconomics/Exercise-2025spring/Chapter-2-Exercises.pdf",
         "downloadText": "下载 Chapter-2-Exercises.pdf"
       },
       {
         "name": "Chapter-3-Exercises_Sol.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Macroeconomics/Exercise-2025spring/Chapter-3-Exercises_Sol.pdf",
+        "downloadUrl": "/file/Macroeconomics/Exercise-2025spring/Chapter-3-Exercises_Sol.pdf",
         "downloadText": "下载 Chapter-3-Exercises_Sol.pdf"
       },
       {
         "name": "Chapter-3-Exercises.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Macroeconomics/Exercise-2025spring/Chapter-3-Exercises.pdf",
+        "downloadUrl": "/file/Macroeconomics/Exercise-2025spring/Chapter-3-Exercises.pdf",
         "downloadText": "下载 Chapter-3-Exercises.pdf"
       },
       {
         "name": "Chapter-4-Exercises_Sol.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Macroeconomics/Exercise-2025spring/Chapter-4-Exercises_Sol.pdf",
+        "downloadUrl": "/file/Macroeconomics/Exercise-2025spring/Chapter-4-Exercises_Sol.pdf",
         "downloadText": "下载 Chapter-4-Exercises_Sol.pdf"
       },
       {
         "name": "Chapter-4-Exercises-(1).pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Macroeconomics/Exercise-2025spring/Chapter-4-Exercises-(1).pdf",
+        "downloadUrl": "/file/Macroeconomics/Exercise-2025spring/Chapter-4-Exercises-(1).pdf",
         "downloadText": "下载 Chapter-4-Exercises-(1).pdf"
       },
       {
         "name": "Chapter-5-Exercises_Sol.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Macroeconomics/Exercise-2025spring/Chapter-5-Exercises_Sol.pdf",
+        "downloadUrl": "/file/Macroeconomics/Exercise-2025spring/Chapter-5-Exercises_Sol.pdf",
         "downloadText": "下载 Chapter-5-Exercises_Sol.pdf"
       },
       {
         "name": "Chapter-5-Exercises.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Macroeconomics/Exercise-2025spring/Chapter-5-Exercises.pdf",
+        "downloadUrl": "/file/Macroeconomics/Exercise-2025spring/Chapter-5-Exercises.pdf",
         "downloadText": "下载 Chapter-5-Exercises.pdf"
       },
       {
         "name": "Chapter-6-Exercises_Sol.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Macroeconomics/Exercise-2025spring/Chapter-6-Exercises_Sol.pdf",
+        "downloadUrl": "/file/Macroeconomics/Exercise-2025spring/Chapter-6-Exercises_Sol.pdf",
         "downloadText": "下载 Chapter-6-Exercises_Sol.pdf"
       },
       {
         "name": "Chapter-6-Exercises.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Macroeconomics/Exercise-2025spring/Chapter-6-Exercises.pdf",
+        "downloadUrl": "/file/Macroeconomics/Exercise-2025spring/Chapter-6-Exercises.pdf",
         "downloadText": "下载 Chapter-6-Exercises.pdf"
       },
       {
         "name": "Chapter-7-Exercises_Sol.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Macroeconomics/Exercise-2025spring/Chapter-7-Exercises_Sol.pdf",
+        "downloadUrl": "/file/Macroeconomics/Exercise-2025spring/Chapter-7-Exercises_Sol.pdf",
         "downloadText": "下载 Chapter-7-Exercises_Sol.pdf"
       },
       {
         "name": "Chapter-7-Exercises.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Macroeconomics/Exercise-2025spring/Chapter-7-Exercises.pdf",
+        "downloadUrl": "/file/Macroeconomics/Exercise-2025spring/Chapter-7-Exercises.pdf",
         "downloadText": "下载 Chapter-7-Exercises.pdf"
       },
       {
         "name": "Chapter-8-Exercises_Sol.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Macroeconomics/Exercise-2025spring/Chapter-8-Exercises_Sol.pdf",
+        "downloadUrl": "/file/Macroeconomics/Exercise-2025spring/Chapter-8-Exercises_Sol.pdf",
         "downloadText": "下载 Chapter-8-Exercises_Sol.pdf"
       },
       {
         "name": "Chapter-8-Exercises.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Macroeconomics/Exercise-2025spring/Chapter-8-Exercises.pdf",
+        "downloadUrl": "/file/Macroeconomics/Exercise-2025spring/Chapter-8-Exercises.pdf",
         "downloadText": "下载 Chapter-8-Exercises.pdf"
       },
       {
         "name": "Chapter-9-Exercises_Sol.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Macroeconomics/Exercise-2025spring/Chapter-9-Exercises_Sol.pdf",
+        "downloadUrl": "/file/Macroeconomics/Exercise-2025spring/Chapter-9-Exercises_Sol.pdf",
         "downloadText": "下载 Chapter-9-Exercises_Sol.pdf"
       },
       {
         "name": "Chapter-9-Exercises.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Macroeconomics/Exercise-2025spring/Chapter-9-Exercises.pdf",
+        "downloadUrl": "/file/Macroeconomics/Exercise-2025spring/Chapter-9-Exercises.pdf",
         "downloadText": "下载 Chapter-9-Exercises.pdf"
       }
     ],
-    "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Macroeconomics/Exercise-2025spring/",
+    "downloadUrl": "/folder/Macroeconomics/Exercise-2025spring",
     "downloadText": "下载整个 Exercise-2025spring 文件夹 (ZIP格式)"
-  },
-  {
-    "name": "L1_ECON2113_T.Zhi-v.1.0.pdf",
-    "type": "file",
-    "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Macroeconomics/L1_ECON2113_T.Zhi-v.1.0.pdf",
-    "downloadText": "下载 L1_ECON2113_T.Zhi-v.1.0.pdf"
   },
   {
     "name": "notes",
@@ -243,97 +236,108 @@ const treeData = reactive([
       {
         "name": "IPPTChap001.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Macroeconomics/notes/IPPTChap001.pdf",
+        "downloadUrl": "/file/Macroeconomics/notes/IPPTChap001.pdf",
         "downloadText": "下载 IPPTChap001.pdf"
       },
       {
         "name": "IPPTChap002.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Macroeconomics/notes/IPPTChap002.pdf",
+        "downloadUrl": "/file/Macroeconomics/notes/IPPTChap002.pdf",
         "downloadText": "下载 IPPTChap002.pdf"
       },
       {
         "name": "IPPTChap003.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Macroeconomics/notes/IPPTChap003.pdf",
+        "downloadUrl": "/file/Macroeconomics/notes/IPPTChap003.pdf",
         "downloadText": "下载 IPPTChap003.pdf"
       },
       {
         "name": "IPPTChap004.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Macroeconomics/notes/IPPTChap004.pdf",
+        "downloadUrl": "/file/Macroeconomics/notes/IPPTChap004.pdf",
         "downloadText": "下载 IPPTChap004.pdf"
       },
       {
         "name": "IPPTChap005.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Macroeconomics/notes/IPPTChap005.pdf",
+        "downloadUrl": "/file/Macroeconomics/notes/IPPTChap005.pdf",
         "downloadText": "下载 IPPTChap005.pdf"
       },
       {
         "name": "IPPTChap006.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Macroeconomics/notes/IPPTChap006.pdf",
+        "downloadUrl": "/file/Macroeconomics/notes/IPPTChap006.pdf",
         "downloadText": "下载 IPPTChap006.pdf"
       },
       {
         "name": "IPPTChap007.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Macroeconomics/notes/IPPTChap007.pdf",
+        "downloadUrl": "/file/Macroeconomics/notes/IPPTChap007.pdf",
         "downloadText": "下载 IPPTChap007.pdf"
       },
       {
         "name": "IPPTChap009.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Macroeconomics/notes/IPPTChap009.pdf",
+        "downloadUrl": "/file/Macroeconomics/notes/IPPTChap009.pdf",
         "downloadText": "下载 IPPTChap009.pdf"
       },
       {
         "name": "IPPTChap010.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Macroeconomics/notes/IPPTChap010.pdf",
+        "downloadUrl": "/file/Macroeconomics/notes/IPPTChap010.pdf",
         "downloadText": "下载 IPPTChap010.pdf"
       },
       {
         "name": "IPPTChap011.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Macroeconomics/notes/IPPTChap011.pdf",
+        "downloadUrl": "/file/Macroeconomics/notes/IPPTChap011.pdf",
         "downloadText": "下载 IPPTChap011.pdf"
       },
       {
         "name": "IPPTChap016.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Macroeconomics/notes/IPPTChap016.pdf",
+        "downloadUrl": "/file/Macroeconomics/notes/IPPTChap016.pdf",
         "downloadText": "下载 IPPTChap016.pdf"
       },
       {
         "name": "IPPTChap017.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Macroeconomics/notes/IPPTChap017.pdf",
+        "downloadUrl": "/file/Macroeconomics/notes/IPPTChap017.pdf",
         "downloadText": "下载 IPPTChap017.pdf"
       }
     ],
-    "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Macroeconomics/notes/",
+    "downloadUrl": "/folder/Macroeconomics/notes",
     "downloadText": "下载整个 notes 文件夹 (ZIP格式)"
+  },
+  {
+    "name": "L1_ECON2113_T.Zhi-v.1.0.pdf",
+    "type": "file",
+    "downloadUrl": "/file/Macroeconomics/L1_ECON2113_T.Zhi-v.1.0.pdf",
+    "downloadText": "下载 L1_ECON2113_T.Zhi-v.1.0.pdf"
   }
 ])
+const courseDownloadUrl = '/folder/Macroeconomics'
 
 // 添加全局下载函数，方便调试
 if (typeof window !== 'undefined') {
-  window.downloadFile = async (url) => {
+  window.downloadFile = async (path) => {
     try {
+      const { hostname, port } = window.location;
+      const url = (!port || port === '80' || port === '443')
+        ? path
+        : `http://${hostname}:8787${path}`;
       const response = await fetch(url);
       if (!response.ok) throw new Error(`下载失败: ${response.status}`);
 
       const blob = await response.blob();
-      const downloadUrl = window.URL.createObjectURL(blob);
+      const blobUrl = window.URL.createObjectURL(blob);
       const a = document.createElement('a');
-      a.href = downloadUrl;
+      a.href = blobUrl;
       a.download = 'download';
       document.body.appendChild(a);
       a.click();
       document.body.removeChild(a);
-      window.URL.revokeObjectURL(downloadUrl);
+      window.URL.revokeObjectURL(blobUrl);
     } catch (error) {
       console.error('下载错误:', error);
       alert(`下载失败: ${error.message}`);
@@ -344,7 +348,7 @@ if (typeof window !== 'undefined') {
 
 <ClientOnly>
   <div class="tree-container">
-    <FileTree :data="treeData" />
+    <FileTree :data="treeData" :courseDownloadUrl="courseDownloadUrl" />
   </div>
 </ClientOnly>
 

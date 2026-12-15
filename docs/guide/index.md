@@ -40,13 +40,12 @@
 A: 课程资料正在持续收集中，如果您有相关课程的资料，欢迎[贡献](/contribute/)！
 
 ### Q: 文件下载速度慢怎么办？
-A: 由于文件托管在GitHub，下载速度可能受网络环境影响。建议在网络状况良好时下载大文件。
+A: 由于服务器算力限制，如遇下载速度慢等情况，请您耐心等待或稍后再试
 
 ### Q: 如何贡献课程资料？
 A: 请查看[贡献指南](/contribute/)了解详细流程。
 
-### Q: 遇到文件损坏或无法下载怎么办？
-A: 请在GitHub仓库中提交Issue，我们会尽快处理。
+
 
 ## 最佳实践
 
@@ -59,9 +58,8 @@ A: 请在GitHub仓库中提交Issue，我们会尽快处理。
 
 如果您有任何问题或建议，可以通过以下方式联系我们：
 
-- **GitHub Issues**: [提交问题或建议](https://github.com/FM-Course/course-sharing-web/issues)
 - **Email**: fm-course@outlook.com
-- **项目主页**: [GitHub仓库](https://github.com/FM-Course/course-sharing-web)
+
 
 ---
 

@@ -2,14 +2,25 @@ import { defineConfig } from 'vitepress'
 import fs from 'fs'
 import path from 'path'
 
-// 读取课程信息文件
+// 从合并后的 manifest.json 读取课程信息
 function readCourseInfo() {
-  const courseInfoPath = path.join(__dirname, 'public/course-info.json')
+  const manifestPath = path.join(__dirname, 'public/manifest.json')
   try {
-    const data = fs.readFileSync(courseInfoPath, 'utf8')
-    return JSON.parse(data)
+    const data = fs.readFileSync(manifestPath, 'utf8')
+    const manifest = JSON.parse(data)
+    // 从 manifest.courses 提取课程元数据，保持与原来 course-info.json 兼容的格式
+    const courseInfo = {}
+    for (const [courseSlug, courseData] of Object.entries(manifest.courses || {})) {
+      courseInfo[courseSlug] = {
+        title: courseData.name || courseSlug.replace(/-/g, ' '),
+        code: courseData.code || '',
+        category: courseData.category || 'Other',
+        rank: courseData.rank || ''
+      }
+    }
+    return courseInfo
   } catch (error) {
-    console.error('Error reading course-info.json:', error)
+    console.error('Error reading manifest.json:', error)
     return {}
   }
 }
@@ -94,6 +105,15 @@ function generateCoursesSidebar() {
 
 export default defineConfig({
   title: 'BNBU-FM课程攻略',
+
+  // 开发服务器代理：将 /log/ 请求转发到下载服务器
+  vite: {
+    server: {
+      proxy: {
+        '/log': 'http://localhost:8787',
+      },
+    },
+  },
   description: '北京师范大学-香港浸会大学联合国际学院金融数学专业课程资料共享平台',
   base: '/',
 
@@ -110,9 +130,9 @@ export default defineConfig({
       '/courses/': generateCoursesSidebar(),
     },
 
-    socialLinks: [
-      { icon: 'github', link: 'https://github.com/FM-Course/bnbu-fm-course-sharing' }
-    ],
+    // socialLinks: [
+    //   { icon: 'github', link: 'https://github.com/FM-Course/bnbu-fm-course-sharing' }
+    // ],
 
     footer: {
       message: 'BNBU-FM课程攻略共享计划',

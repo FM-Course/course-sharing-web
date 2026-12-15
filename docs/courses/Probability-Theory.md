@@ -12,7 +12,6 @@ editLink: false
 ::: tip 下载说明
 - 点击文件旁边的 **"下载"** 按钮下载单个文件
 - 点击文件夹旁边的 **"下载文件夹"** 按钮下载整个文件夹（ZIP格式）
-- CloudFlare 的云服务在国内可能访问不畅，建议搭配科学上网食用本项目
 :::
 
 <script setup>
@@ -27,161 +26,161 @@ const treeData = reactive([
       {
         "name": "PT_Assignment-1_Sol.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Probability-Theory/Assignment-23fall/PT_Assignment-1_Sol.pdf",
+        "downloadUrl": "/file/Probability-Theory/Assignment-23fall/PT_Assignment-1_Sol.pdf",
         "downloadText": "下载 PT_Assignment-1_Sol.pdf"
       },
       {
         "name": "PT_Assignment-1.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Probability-Theory/Assignment-23fall/PT_Assignment-1.pdf",
+        "downloadUrl": "/file/Probability-Theory/Assignment-23fall/PT_Assignment-1.pdf",
         "downloadText": "下载 PT_Assignment-1.pdf"
       },
       {
         "name": "PT_Assignment-10_Sol.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Probability-Theory/Assignment-23fall/PT_Assignment-10_Sol.pdf",
+        "downloadUrl": "/file/Probability-Theory/Assignment-23fall/PT_Assignment-10_Sol.pdf",
         "downloadText": "下载 PT_Assignment-10_Sol.pdf"
       },
       {
         "name": "PT_Assignment-10.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Probability-Theory/Assignment-23fall/PT_Assignment-10.pdf",
+        "downloadUrl": "/file/Probability-Theory/Assignment-23fall/PT_Assignment-10.pdf",
         "downloadText": "下载 PT_Assignment-10.pdf"
       },
       {
         "name": "PT_Assignment-11_Sol.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Probability-Theory/Assignment-23fall/PT_Assignment-11_Sol.pdf",
+        "downloadUrl": "/file/Probability-Theory/Assignment-23fall/PT_Assignment-11_Sol.pdf",
         "downloadText": "下载 PT_Assignment-11_Sol.pdf"
       },
       {
         "name": "PT_Assignment-11.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Probability-Theory/Assignment-23fall/PT_Assignment-11.pdf",
+        "downloadUrl": "/file/Probability-Theory/Assignment-23fall/PT_Assignment-11.pdf",
         "downloadText": "下载 PT_Assignment-11.pdf"
       },
       {
         "name": "PT_Assignment-12_Sol.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Probability-Theory/Assignment-23fall/PT_Assignment-12_Sol.pdf",
+        "downloadUrl": "/file/Probability-Theory/Assignment-23fall/PT_Assignment-12_Sol.pdf",
         "downloadText": "下载 PT_Assignment-12_Sol.pdf"
       },
       {
         "name": "PT_Assignment-12.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Probability-Theory/Assignment-23fall/PT_Assignment-12.pdf",
+        "downloadUrl": "/file/Probability-Theory/Assignment-23fall/PT_Assignment-12.pdf",
         "downloadText": "下载 PT_Assignment-12.pdf"
       },
       {
         "name": "PT_Assignment-13_Sol.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Probability-Theory/Assignment-23fall/PT_Assignment-13_Sol.pdf",
+        "downloadUrl": "/file/Probability-Theory/Assignment-23fall/PT_Assignment-13_Sol.pdf",
         "downloadText": "下载 PT_Assignment-13_Sol.pdf"
       },
       {
         "name": "PT_Assignment-13.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Probability-Theory/Assignment-23fall/PT_Assignment-13.pdf",
+        "downloadUrl": "/file/Probability-Theory/Assignment-23fall/PT_Assignment-13.pdf",
         "downloadText": "下载 PT_Assignment-13.pdf"
       },
       {
         "name": "PT_Assignment-2_Sol.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Probability-Theory/Assignment-23fall/PT_Assignment-2_Sol.pdf",
+        "downloadUrl": "/file/Probability-Theory/Assignment-23fall/PT_Assignment-2_Sol.pdf",
         "downloadText": "下载 PT_Assignment-2_Sol.pdf"
       },
       {
         "name": "PT_Assignment-2.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Probability-Theory/Assignment-23fall/PT_Assignment-2.pdf",
+        "downloadUrl": "/file/Probability-Theory/Assignment-23fall/PT_Assignment-2.pdf",
         "downloadText": "下载 PT_Assignment-2.pdf"
       },
       {
         "name": "PT_Assignment-3_Sol.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Probability-Theory/Assignment-23fall/PT_Assignment-3_Sol.pdf",
+        "downloadUrl": "/file/Probability-Theory/Assignment-23fall/PT_Assignment-3_Sol.pdf",
         "downloadText": "下载 PT_Assignment-3_Sol.pdf"
       },
       {
         "name": "PT_Assignment-3.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Probability-Theory/Assignment-23fall/PT_Assignment-3.pdf",
+        "downloadUrl": "/file/Probability-Theory/Assignment-23fall/PT_Assignment-3.pdf",
         "downloadText": "下载 PT_Assignment-3.pdf"
       },
       {
         "name": "PT_Assignment-4_Sol_new.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Probability-Theory/Assignment-23fall/PT_Assignment-4_Sol_new.pdf",
+        "downloadUrl": "/file/Probability-Theory/Assignment-23fall/PT_Assignment-4_Sol_new.pdf",
         "downloadText": "下载 PT_Assignment-4_Sol_new.pdf"
       },
       {
         "name": "PT_Assignment-4.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Probability-Theory/Assignment-23fall/PT_Assignment-4.pdf",
+        "downloadUrl": "/file/Probability-Theory/Assignment-23fall/PT_Assignment-4.pdf",
         "downloadText": "下载 PT_Assignment-4.pdf"
       },
       {
         "name": "PT_Assignment-5_Sol.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Probability-Theory/Assignment-23fall/PT_Assignment-5_Sol.pdf",
+        "downloadUrl": "/file/Probability-Theory/Assignment-23fall/PT_Assignment-5_Sol.pdf",
         "downloadText": "下载 PT_Assignment-5_Sol.pdf"
       },
       {
         "name": "PT_Assignment-5.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Probability-Theory/Assignment-23fall/PT_Assignment-5.pdf",
+        "downloadUrl": "/file/Probability-Theory/Assignment-23fall/PT_Assignment-5.pdf",
         "downloadText": "下载 PT_Assignment-5.pdf"
       },
       {
         "name": "PT_Assignment-6_Sol.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Probability-Theory/Assignment-23fall/PT_Assignment-6_Sol.pdf",
+        "downloadUrl": "/file/Probability-Theory/Assignment-23fall/PT_Assignment-6_Sol.pdf",
         "downloadText": "下载 PT_Assignment-6_Sol.pdf"
       },
       {
         "name": "PT_Assignment-6.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Probability-Theory/Assignment-23fall/PT_Assignment-6.pdf",
+        "downloadUrl": "/file/Probability-Theory/Assignment-23fall/PT_Assignment-6.pdf",
         "downloadText": "下载 PT_Assignment-6.pdf"
       },
       {
         "name": "PT_Assignment-7_Sol.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Probability-Theory/Assignment-23fall/PT_Assignment-7_Sol.pdf",
+        "downloadUrl": "/file/Probability-Theory/Assignment-23fall/PT_Assignment-7_Sol.pdf",
         "downloadText": "下载 PT_Assignment-7_Sol.pdf"
       },
       {
         "name": "PT_Assignment-7.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Probability-Theory/Assignment-23fall/PT_Assignment-7.pdf",
+        "downloadUrl": "/file/Probability-Theory/Assignment-23fall/PT_Assignment-7.pdf",
         "downloadText": "下载 PT_Assignment-7.pdf"
       },
       {
         "name": "PT_Assignment-8_Sol.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Probability-Theory/Assignment-23fall/PT_Assignment-8_Sol.pdf",
+        "downloadUrl": "/file/Probability-Theory/Assignment-23fall/PT_Assignment-8_Sol.pdf",
         "downloadText": "下载 PT_Assignment-8_Sol.pdf"
       },
       {
         "name": "PT_Assignment-8.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Probability-Theory/Assignment-23fall/PT_Assignment-8.pdf",
+        "downloadUrl": "/file/Probability-Theory/Assignment-23fall/PT_Assignment-8.pdf",
         "downloadText": "下载 PT_Assignment-8.pdf"
       },
       {
         "name": "PT_Assignment-9_Sol.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Probability-Theory/Assignment-23fall/PT_Assignment-9_Sol.pdf",
+        "downloadUrl": "/file/Probability-Theory/Assignment-23fall/PT_Assignment-9_Sol.pdf",
         "downloadText": "下载 PT_Assignment-9_Sol.pdf"
       },
       {
         "name": "PT_Assignment-9.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Probability-Theory/Assignment-23fall/PT_Assignment-9.pdf",
+        "downloadUrl": "/file/Probability-Theory/Assignment-23fall/PT_Assignment-9.pdf",
         "downloadText": "下载 PT_Assignment-9.pdf"
       }
     ],
-    "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Probability-Theory/Assignment-23fall/",
+    "downloadUrl": "/folder/Probability-Theory/Assignment-23fall",
     "downloadText": "下载整个 Assignment-23fall 文件夹 (ZIP格式)"
   },
   {
@@ -192,67 +191,72 @@ const treeData = reactive([
       {
         "name": "AP_Chap-0_Introduction.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Probability-Theory/Notes-and-Slides-23fall/AP_Chap-0_Introduction.pdf",
+        "downloadUrl": "/file/Probability-Theory/Notes-and-Slides-23fall/AP_Chap-0_Introduction.pdf",
         "downloadText": "下载 AP_Chap-0_Introduction.pdf"
       },
       {
         "name": "PT-Chap-1.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Probability-Theory/Notes-and-Slides-23fall/PT-Chap-1.pdf",
+        "downloadUrl": "/file/Probability-Theory/Notes-and-Slides-23fall/PT-Chap-1.pdf",
         "downloadText": "下载 PT-Chap-1.pdf"
       },
       {
         "name": "PT-Chap-2.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Probability-Theory/Notes-and-Slides-23fall/PT-Chap-2.pdf",
+        "downloadUrl": "/file/Probability-Theory/Notes-and-Slides-23fall/PT-Chap-2.pdf",
         "downloadText": "下载 PT-Chap-2.pdf"
       },
       {
         "name": "PT-Chap-3.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Probability-Theory/Notes-and-Slides-23fall/PT-Chap-3.pdf",
+        "downloadUrl": "/file/Probability-Theory/Notes-and-Slides-23fall/PT-Chap-3.pdf",
         "downloadText": "下载 PT-Chap-3.pdf"
       },
       {
         "name": "PT-Chap-4.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Probability-Theory/Notes-and-Slides-23fall/PT-Chap-4.pdf",
+        "downloadUrl": "/file/Probability-Theory/Notes-and-Slides-23fall/PT-Chap-4.pdf",
         "downloadText": "下载 PT-Chap-4.pdf"
       },
       {
         "name": "PT-Chap-5.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Probability-Theory/Notes-and-Slides-23fall/PT-Chap-5.pdf",
+        "downloadUrl": "/file/Probability-Theory/Notes-and-Slides-23fall/PT-Chap-5.pdf",
         "downloadText": "下载 PT-Chap-5.pdf"
       },
       {
         "name": "PT-Chap-6.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Probability-Theory/Notes-and-Slides-23fall/PT-Chap-6.pdf",
+        "downloadUrl": "/file/Probability-Theory/Notes-and-Slides-23fall/PT-Chap-6.pdf",
         "downloadText": "下载 PT-Chap-6.pdf"
       }
     ],
-    "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Probability-Theory/Notes-and-Slides-23fall/",
+    "downloadUrl": "/folder/Probability-Theory/Notes-and-Slides-23fall",
     "downloadText": "下载整个 Notes-and-Slides-23fall 文件夹 (ZIP格式)"
   }
 ])
+const courseDownloadUrl = '/folder/Probability-Theory'
 
 // 添加全局下载函数，方便调试
 if (typeof window !== 'undefined') {
-  window.downloadFile = async (url) => {
+  window.downloadFile = async (path) => {
     try {
+      const { hostname, port } = window.location;
+      const url = (!port || port === '80' || port === '443')
+        ? path
+        : `http://${hostname}:8787${path}`;
       const response = await fetch(url);
       if (!response.ok) throw new Error(`下载失败: ${response.status}`);
 
       const blob = await response.blob();
-      const downloadUrl = window.URL.createObjectURL(blob);
+      const blobUrl = window.URL.createObjectURL(blob);
       const a = document.createElement('a');
-      a.href = downloadUrl;
+      a.href = blobUrl;
       a.download = 'download';
       document.body.appendChild(a);
       a.click();
       document.body.removeChild(a);
-      window.URL.revokeObjectURL(downloadUrl);
+      window.URL.revokeObjectURL(blobUrl);
     } catch (error) {
       console.error('下载错误:', error);
       alert(`下载失败: ${error.message}`);
@@ -263,7 +267,7 @@ if (typeof window !== 'undefined') {
 
 <ClientOnly>
   <div class="tree-container">
-    <FileTree :data="treeData" />
+    <FileTree :data="treeData" :courseDownloadUrl="courseDownloadUrl" />
   </div>
 </ClientOnly>
 

@@ -49,6 +49,23 @@
         </div>
       </div>
     </div>
+
+    <div v-if="courseDownloadUrl" class="tree-item">
+      <div class="course-download-bar">
+        <!-- <span class="course-download-label">📦 本课程全部内容</span> -->
+        <button
+          v-if="!courseDownloading.active"
+          class="download-btn"
+          @click="downloadCourse"
+          title="下载本课程所有内容 (ZIP格式)"
+        >
+          下载本课程所有内容
+        </button>
+        <div v-else class="download-progress-inline">
+          <span class="progress-text">{{ courseDownloadProgress }}%</span>
+        </div>
+      </div>
+    </div>
   </div>
 </template>
 
@@ -59,11 +76,29 @@ const props = defineProps({
   data: {
     type: Array,
     required: true
+  },
+  courseDownloadUrl: {
+    type: String,
+    default: ''
   }
 })
 
 // 下载状态管理
 const downloads = reactive(new Map())  // item -> downloadState
+const courseDownloading = reactive({ active: false, percent: 0 })
+const courseDownloadProgress = computed(() => courseDownloading.percent)
+
+// 动态构造下载 URL
+// - 生产环境 (nginx 80/443): 直接走同源，nginx 反向代理到下载服务
+// - 开发环境 (VitePress 5173): 指向独立下载服务器端口 8787
+function resolveDownloadUrl(path) {
+  if (typeof window === 'undefined') return path
+  const { hostname, port } = window.location
+  if (!port || port === '80' || port === '443') {
+    return path  // 同源，nginx 会代理 /file/ /folder/
+  }
+  return `http://${hostname}:8787${path}`
+}
 
 // 1. 排序逻辑：文件夹在前，文件在后，同类字典序
 const sortedData = computed(() => {
@@ -103,12 +138,80 @@ function getDownloadProgress(item) {
   return downloads.get(item) || { percent: 0 }
 }
 
-// 4. 下载功能（带进度条）
+// 4. 下载本课程所有内容
+const downloadCourse = async () => {
+  if (!props.courseDownloadUrl || courseDownloading.active) return
+
+  try {
+    courseDownloading.active = true
+    courseDownloading.percent = 0
+
+    const downloadUrl = resolveDownloadUrl(props.courseDownloadUrl)
+    const response = await fetch(downloadUrl)
+    if (!response.ok) {
+      throw new Error(`下载失败: ${response.status} ${response.statusText}`)
+    }
+
+    let filename = 'course.zip'
+    const contentDisposition = response.headers.get('Content-Disposition')
+    if (contentDisposition) {
+      const match = contentDisposition.match(/filename="?(.+?)"?$/i)
+      if (match) {
+        filename = decodeURIComponent(match[1])
+      }
+    }
+
+    const contentLength = response.headers.get('Content-Length')
+    const total = contentLength ? parseInt(contentLength, 10) : 0
+
+    const reader = response.body.getReader()
+    const chunks = []
+    let received = 0
+
+    while (true) {
+      const { done, value } = await reader.read()
+      if (done) break
+      chunks.push(value)
+      received += value.length
+      if (total > 0) {
+        courseDownloading.percent = Math.min(100, Math.round((received / total) * 100))
+      }
+    }
+
+    courseDownloading.percent = 100
+
+    const blob = new Blob(chunks)
+    const url = window.URL.createObjectURL(blob)
+    const a = document.createElement('a')
+    a.href = url
+    a.download = filename
+    document.body.appendChild(a)
+    a.click()
+    document.body.removeChild(a)
+    window.URL.revokeObjectURL(url)
+
+    setTimeout(() => {
+      courseDownloading.active = false
+      courseDownloading.percent = 0
+    }, 1000)
+
+  } catch (error) {
+    console.error('课程下载错误:', error)
+    alert(`下载失败: ${error.message}`)
+    setTimeout(() => {
+      courseDownloading.active = false
+      courseDownloading.percent = 0
+    }, 3000)
+  }
+}
+
+// 5. 下载功能（带进度条）
 const downloadItem = async (item) => {
   if (!item.downloadUrl || downloads.has(item)) return
 
   try {
-    console.log(`开始下载: ${item.name}`, item.downloadUrl)
+    const downloadUrl = resolveDownloadUrl(item.downloadUrl)
+    console.log(`开始下载: ${item.name}`, downloadUrl)
 
     // 初始化下载状态
     const downloadState = reactive({
@@ -119,7 +222,7 @@ const downloadItem = async (item) => {
 
     downloads.set(item, downloadState)
 
-    const response = await fetch(item.downloadUrl)
+    const response = await fetch(downloadUrl)
 
     if (!response.ok) {
       throw new Error(`下载失败: ${response.status} ${response.statusText}`)
@@ -305,6 +408,22 @@ const downloadItem = async (item) => {
 
 .progress-text {
   color: var(--vp-button-brand-bg);
+}
+
+.course-download-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 6px 8px;
+  border-radius: 6px;
+  background: var(--vp-c-bg-soft);
+  border: 1px solid var(--vp-c-divider);
+}
+
+.course-download-label {
+  font-size: 0.9em;
+  color: var(--vp-c-text-2);
 }
 
 .folder-content {

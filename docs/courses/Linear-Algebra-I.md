@@ -12,7 +12,6 @@ editLink: false
 ::: tip 下载说明
 - 点击文件旁边的 **"下载"** 按钮下载单个文件
 - 点击文件夹旁边的 **"下载文件夹"** 按钮下载整个文件夹（ZIP格式）
-- CloudFlare 的云服务在国内可能访问不畅，建议搭配科学上网食用本项目
 :::
 
 <script setup>
@@ -27,71 +26,71 @@ const treeData = reactive([
       {
         "name": "HW1a.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Linear-Algebra-I/Homework-22fall/HW1a.pdf",
+        "downloadUrl": "/file/Linear-Algebra-I/Homework-22fall/HW1a.pdf",
         "downloadText": "下载 HW1a.pdf"
       },
       {
         "name": "HW1b.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Linear-Algebra-I/Homework-22fall/HW1b.pdf",
+        "downloadUrl": "/file/Linear-Algebra-I/Homework-22fall/HW1b.pdf",
         "downloadText": "下载 HW1b.pdf"
       },
       {
         "name": "HW2.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Linear-Algebra-I/Homework-22fall/HW2.pdf",
+        "downloadUrl": "/file/Linear-Algebra-I/Homework-22fall/HW2.pdf",
         "downloadText": "下载 HW2.pdf"
       },
       {
         "name": "HW2b.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Linear-Algebra-I/Homework-22fall/HW2b.pdf",
+        "downloadUrl": "/file/Linear-Algebra-I/Homework-22fall/HW2b.pdf",
         "downloadText": "下载 HW2b.pdf"
       },
       {
         "name": "HW3a.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Linear-Algebra-I/Homework-22fall/HW3a.pdf",
+        "downloadUrl": "/file/Linear-Algebra-I/Homework-22fall/HW3a.pdf",
         "downloadText": "下载 HW3a.pdf"
       },
       {
         "name": "HW3b.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Linear-Algebra-I/Homework-22fall/HW3b.pdf",
+        "downloadUrl": "/file/Linear-Algebra-I/Homework-22fall/HW3b.pdf",
         "downloadText": "下载 HW3b.pdf"
       },
       {
         "name": "HW4a.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Linear-Algebra-I/Homework-22fall/HW4a.pdf",
+        "downloadUrl": "/file/Linear-Algebra-I/Homework-22fall/HW4a.pdf",
         "downloadText": "下载 HW4a.pdf"
       },
       {
         "name": "HW4b.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Linear-Algebra-I/Homework-22fall/HW4b.pdf",
+        "downloadUrl": "/file/Linear-Algebra-I/Homework-22fall/HW4b.pdf",
         "downloadText": "下载 HW4b.pdf"
       },
       {
         "name": "HW5a.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Linear-Algebra-I/Homework-22fall/HW5a.pdf",
+        "downloadUrl": "/file/Linear-Algebra-I/Homework-22fall/HW5a.pdf",
         "downloadText": "下载 HW5a.pdf"
       },
       {
         "name": "HW5b.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Linear-Algebra-I/Homework-22fall/HW5b.pdf",
+        "downloadUrl": "/file/Linear-Algebra-I/Homework-22fall/HW5b.pdf",
         "downloadText": "下载 HW5b.pdf"
       },
       {
         "name": "HW7.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Linear-Algebra-I/Homework-22fall/HW7.pdf",
+        "downloadUrl": "/file/Linear-Algebra-I/Homework-22fall/HW7.pdf",
         "downloadText": "下载 HW7.pdf"
       }
     ],
-    "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Linear-Algebra-I/Homework-22fall/",
+    "downloadUrl": "/folder/Linear-Algebra-I/Homework-22fall",
     "downloadText": "下载整个 Homework-22fall 文件夹 (ZIP格式)"
   },
   {
@@ -102,78 +101,66 @@ const treeData = reactive([
       {
         "name": "HW1.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Linear-Algebra-I/Homework-24fall/HW1.pdf",
+        "downloadUrl": "/file/Linear-Algebra-I/Homework-24fall/HW1.pdf",
         "downloadText": "下载 HW1.pdf"
       },
       {
         "name": "HW10.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Linear-Algebra-I/Homework-24fall/HW10.pdf",
+        "downloadUrl": "/file/Linear-Algebra-I/Homework-24fall/HW10.pdf",
         "downloadText": "下载 HW10.pdf"
       },
       {
         "name": "HW2.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Linear-Algebra-I/Homework-24fall/HW2.pdf",
+        "downloadUrl": "/file/Linear-Algebra-I/Homework-24fall/HW2.pdf",
         "downloadText": "下载 HW2.pdf"
       },
       {
         "name": "HW3.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Linear-Algebra-I/Homework-24fall/HW3.pdf",
+        "downloadUrl": "/file/Linear-Algebra-I/Homework-24fall/HW3.pdf",
         "downloadText": "下载 HW3.pdf"
       },
       {
         "name": "HW4.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Linear-Algebra-I/Homework-24fall/HW4.pdf",
+        "downloadUrl": "/file/Linear-Algebra-I/Homework-24fall/HW4.pdf",
         "downloadText": "下载 HW4.pdf"
       },
       {
         "name": "HW5.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Linear-Algebra-I/Homework-24fall/HW5.pdf",
+        "downloadUrl": "/file/Linear-Algebra-I/Homework-24fall/HW5.pdf",
         "downloadText": "下载 HW5.pdf"
       },
       {
         "name": "HW6.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Linear-Algebra-I/Homework-24fall/HW6.pdf",
+        "downloadUrl": "/file/Linear-Algebra-I/Homework-24fall/HW6.pdf",
         "downloadText": "下载 HW6.pdf"
       },
       {
         "name": "HW7.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Linear-Algebra-I/Homework-24fall/HW7.pdf",
+        "downloadUrl": "/file/Linear-Algebra-I/Homework-24fall/HW7.pdf",
         "downloadText": "下载 HW7.pdf"
       },
       {
         "name": "HW8.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Linear-Algebra-I/Homework-24fall/HW8.pdf",
+        "downloadUrl": "/file/Linear-Algebra-I/Homework-24fall/HW8.pdf",
         "downloadText": "下载 HW8.pdf"
       },
       {
         "name": "HW9.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Linear-Algebra-I/Homework-24fall/HW9.pdf",
+        "downloadUrl": "/file/Linear-Algebra-I/Homework-24fall/HW9.pdf",
         "downloadText": "下载 HW9.pdf"
       }
     ],
-    "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Linear-Algebra-I/Homework-24fall/",
+    "downloadUrl": "/folder/Linear-Algebra-I/Homework-24fall",
     "downloadText": "下载整个 Homework-24fall 文件夹 (ZIP格式)"
-  },
-  {
-    "name": "introduction-to-matlab-2.pdf",
-    "type": "file",
-    "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Linear-Algebra-I/introduction-to-matlab-2.pdf",
-    "downloadText": "下载 introduction-to-matlab-2.pdf"
-  },
-  {
-    "name": "la1-la2单词中英对照清单.pdf",
-    "type": "file",
-    "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Linear-Algebra-I/la1-la2%E5%8D%95%E8%AF%8D%E4%B8%AD%E8%8B%B1%E5%AF%B9%E7%85%A7%E6%B8%85%E5%8D%95.pdf",
-    "downloadText": "下载 la1-la2单词中英对照清单.pdf"
   },
   {
     "name": "Lecture-Slides-22fall",
@@ -183,107 +170,107 @@ const treeData = reactive([
       {
         "name": "LA-Sc11-short.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Linear-Algebra-I/Lecture-Slides-22fall/LA-Sc11-short.pdf",
+        "downloadUrl": "/file/Linear-Algebra-I/Lecture-Slides-22fall/LA-Sc11-short.pdf",
         "downloadText": "下载 LA-Sc11-short.pdf"
       },
       {
         "name": "LA-Sc12-short.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Linear-Algebra-I/Lecture-Slides-22fall/LA-Sc12-short.pdf",
+        "downloadUrl": "/file/Linear-Algebra-I/Lecture-Slides-22fall/LA-Sc12-short.pdf",
         "downloadText": "下载 LA-Sc12-short.pdf"
       },
       {
         "name": "LA-Sc13-short.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Linear-Algebra-I/Lecture-Slides-22fall/LA-Sc13-short.pdf",
+        "downloadUrl": "/file/Linear-Algebra-I/Lecture-Slides-22fall/LA-Sc13-short.pdf",
         "downloadText": "下载 LA-Sc13-short.pdf"
       },
       {
         "name": "LA-Sc14-short.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Linear-Algebra-I/Lecture-Slides-22fall/LA-Sc14-short.pdf",
+        "downloadUrl": "/file/Linear-Algebra-I/Lecture-Slides-22fall/LA-Sc14-short.pdf",
         "downloadText": "下载 LA-Sc14-short.pdf"
       },
       {
         "name": "LA-Sc15-short-(Updated).pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Linear-Algebra-I/Lecture-Slides-22fall/LA-Sc15-short-(Updated).pdf",
+        "downloadUrl": "/file/Linear-Algebra-I/Lecture-Slides-22fall/LA-Sc15-short-(Updated).pdf",
         "downloadText": "下载 LA-Sc15-short-(Updated).pdf"
       },
       {
         "name": "LA-Sc15-short.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Linear-Algebra-I/Lecture-Slides-22fall/LA-Sc15-short.pdf",
+        "downloadUrl": "/file/Linear-Algebra-I/Lecture-Slides-22fall/LA-Sc15-short.pdf",
         "downloadText": "下载 LA-Sc15-short.pdf"
       },
       {
         "name": "LA-Sc16-short.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Linear-Algebra-I/Lecture-Slides-22fall/LA-Sc16-short.pdf",
+        "downloadUrl": "/file/Linear-Algebra-I/Lecture-Slides-22fall/LA-Sc16-short.pdf",
         "downloadText": "下载 LA-Sc16-short.pdf"
       },
       {
         "name": "LA-Sc21-short.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Linear-Algebra-I/Lecture-Slides-22fall/LA-Sc21-short.pdf",
+        "downloadUrl": "/file/Linear-Algebra-I/Lecture-Slides-22fall/LA-Sc21-short.pdf",
         "downloadText": "下载 LA-Sc21-short.pdf"
       },
       {
         "name": "LA-Sc22-short.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Linear-Algebra-I/Lecture-Slides-22fall/LA-Sc22-short.pdf",
+        "downloadUrl": "/file/Linear-Algebra-I/Lecture-Slides-22fall/LA-Sc22-short.pdf",
         "downloadText": "下载 LA-Sc22-short.pdf"
       },
       {
         "name": "LA-Sc23-short.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Linear-Algebra-I/Lecture-Slides-22fall/LA-Sc23-short.pdf",
+        "downloadUrl": "/file/Linear-Algebra-I/Lecture-Slides-22fall/LA-Sc23-short.pdf",
         "downloadText": "下载 LA-Sc23-short.pdf"
       },
       {
         "name": "LA-Sc31-short.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Linear-Algebra-I/Lecture-Slides-22fall/LA-Sc31-short.pdf",
+        "downloadUrl": "/file/Linear-Algebra-I/Lecture-Slides-22fall/LA-Sc31-short.pdf",
         "downloadText": "下载 LA-Sc31-short.pdf"
       },
       {
         "name": "LA-Sc32-short-(updated).pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Linear-Algebra-I/Lecture-Slides-22fall/LA-Sc32-short-(updated).pdf",
+        "downloadUrl": "/file/Linear-Algebra-I/Lecture-Slides-22fall/LA-Sc32-short-(updated).pdf",
         "downloadText": "下载 LA-Sc32-short-(updated).pdf"
       },
       {
         "name": "LA-Sc33-short.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Linear-Algebra-I/Lecture-Slides-22fall/LA-Sc33-short.pdf",
+        "downloadUrl": "/file/Linear-Algebra-I/Lecture-Slides-22fall/LA-Sc33-short.pdf",
         "downloadText": "下载 LA-Sc33-short.pdf"
       },
       {
         "name": "LA-Sc34-short-(Updated).pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Linear-Algebra-I/Lecture-Slides-22fall/LA-Sc34-short-(Updated).pdf",
+        "downloadUrl": "/file/Linear-Algebra-I/Lecture-Slides-22fall/LA-Sc34-short-(Updated).pdf",
         "downloadText": "下载 LA-Sc34-short-(Updated).pdf"
       },
       {
         "name": "LA-Sc35-short.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Linear-Algebra-I/Lecture-Slides-22fall/LA-Sc35-short.pdf",
+        "downloadUrl": "/file/Linear-Algebra-I/Lecture-Slides-22fall/LA-Sc35-short.pdf",
         "downloadText": "下载 LA-Sc35-short.pdf"
       },
       {
         "name": "LA-Sc36-short-1.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Linear-Algebra-I/Lecture-Slides-22fall/LA-Sc36-short-1.pdf",
+        "downloadUrl": "/file/Linear-Algebra-I/Lecture-Slides-22fall/LA-Sc36-short-1.pdf",
         "downloadText": "下载 LA-Sc36-short-1.pdf"
       },
       {
         "name": "LA-Sc36-short-2.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Linear-Algebra-I/Lecture-Slides-22fall/LA-Sc36-short-2.pdf",
+        "downloadUrl": "/file/Linear-Algebra-I/Lecture-Slides-22fall/LA-Sc36-short-2.pdf",
         "downloadText": "下载 LA-Sc36-short-2.pdf"
       }
     ],
-    "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Linear-Algebra-I/Lecture-Slides-22fall/",
+    "downloadUrl": "/folder/Linear-Algebra-I/Lecture-Slides-22fall",
     "downloadText": "下载整个 Lecture-Slides-22fall 文件夹 (ZIP格式)"
   },
   {
@@ -294,55 +281,72 @@ const treeData = reactive([
       {
         "name": "LA-Sc11-6.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Linear-Algebra-I/Lecture-Slides-24fall/LA-Sc11-6.pdf",
+        "downloadUrl": "/file/Linear-Algebra-I/Lecture-Slides-24fall/LA-Sc11-6.pdf",
         "downloadText": "下载 LA-Sc11-6.pdf"
       },
       {
         "name": "LA-Sc21-3.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Linear-Algebra-I/Lecture-Slides-24fall/LA-Sc21-3.pdf",
+        "downloadUrl": "/file/Linear-Algebra-I/Lecture-Slides-24fall/LA-Sc21-3.pdf",
         "downloadText": "下载 LA-Sc21-3.pdf"
       },
       {
         "name": "LA-Sc31--6.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Linear-Algebra-I/Lecture-Slides-24fall/LA-Sc31--6.pdf",
+        "downloadUrl": "/file/Linear-Algebra-I/Lecture-Slides-24fall/LA-Sc31--6.pdf",
         "downloadText": "下载 LA-Sc31--6.pdf"
       },
       {
         "name": "LA-Sc36-short-1-2.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Linear-Algebra-I/Lecture-Slides-24fall/LA-Sc36-short-1-2.pdf",
+        "downloadUrl": "/file/Linear-Algebra-I/Lecture-Slides-24fall/LA-Sc36-short-1-2.pdf",
         "downloadText": "下载 LA-Sc36-short-1-2.pdf"
       }
     ],
-    "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Linear-Algebra-I/Lecture-Slides-24fall/",
+    "downloadUrl": "/folder/Linear-Algebra-I/Lecture-Slides-24fall",
     "downloadText": "下载整个 Lecture-Slides-24fall 文件夹 (ZIP格式)"
+  },
+  {
+    "name": "introduction-to-matlab-2.pdf",
+    "type": "file",
+    "downloadUrl": "/file/Linear-Algebra-I/introduction-to-matlab-2.pdf",
+    "downloadText": "下载 introduction-to-matlab-2.pdf"
+  },
+  {
+    "name": "la1-la2单词中英对照清单.pdf",
+    "type": "file",
+    "downloadUrl": "/file/Linear-Algebra-I/la1-la2%E5%8D%95%E8%AF%8D%E4%B8%AD%E8%8B%B1%E5%AF%B9%E7%85%A7%E6%B8%85%E5%8D%95.pdf",
+    "downloadText": "下载 la1-la2单词中英对照清单.pdf"
   },
   {
     "name": "Wong's-Note-LA1.pdf",
     "type": "file",
-    "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Linear-Algebra-I/Wong's-Note-LA1.pdf",
+    "downloadUrl": "/file/Linear-Algebra-I/Wong's-Note-LA1.pdf",
     "downloadText": "下载 Wong's-Note-LA1.pdf"
   }
 ])
+const courseDownloadUrl = '/folder/Linear-Algebra-I'
 
 // 添加全局下载函数，方便调试
 if (typeof window !== 'undefined') {
-  window.downloadFile = async (url) => {
+  window.downloadFile = async (path) => {
     try {
+      const { hostname, port } = window.location;
+      const url = (!port || port === '80' || port === '443')
+        ? path
+        : `http://${hostname}:8787${path}`;
       const response = await fetch(url);
       if (!response.ok) throw new Error(`下载失败: ${response.status}`);
 
       const blob = await response.blob();
-      const downloadUrl = window.URL.createObjectURL(blob);
+      const blobUrl = window.URL.createObjectURL(blob);
       const a = document.createElement('a');
-      a.href = downloadUrl;
+      a.href = blobUrl;
       a.download = 'download';
       document.body.appendChild(a);
       a.click();
       document.body.removeChild(a);
-      window.URL.revokeObjectURL(downloadUrl);
+      window.URL.revokeObjectURL(blobUrl);
     } catch (error) {
       console.error('下载错误:', error);
       alert(`下载失败: ${error.message}`);
@@ -353,7 +357,7 @@ if (typeof window !== 'undefined') {
 
 <ClientOnly>
   <div class="tree-container">
-    <FileTree :data="treeData" />
+    <FileTree :data="treeData" :courseDownloadUrl="courseDownloadUrl" />
   </div>
 </ClientOnly>
 

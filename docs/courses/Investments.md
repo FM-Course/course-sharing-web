@@ -12,7 +12,6 @@ editLink: false
 ::: tip 下载说明
 - 点击文件旁边的 **"下载"** 按钮下载单个文件
 - 点击文件夹旁边的 **"下载文件夹"** 按钮下载整个文件夹（ZIP格式）
-- CloudFlare 的云服务在国内可能访问不畅，建议搭配科学上网食用本项目
 :::
 
 <script setup>
@@ -27,96 +26,90 @@ const treeData = reactive([
       {
         "name": "Exercise-4-solution.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Investments/Exercises-2024fall/Exercise-4-solution.pdf",
+        "downloadUrl": "/file/Investments/Exercises-2024fall/Exercise-4-solution.pdf",
         "downloadText": "下载 Exercise-4-solution.pdf"
       },
       {
         "name": "Exercises_1_Sol.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Investments/Exercises-2024fall/Exercises_1_Sol.pdf",
+        "downloadUrl": "/file/Investments/Exercises-2024fall/Exercises_1_Sol.pdf",
         "downloadText": "下载 Exercises_1_Sol.pdf"
       },
       {
         "name": "Exercises_2_Sol.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Investments/Exercises-2024fall/Exercises_2_Sol.pdf",
+        "downloadUrl": "/file/Investments/Exercises-2024fall/Exercises_2_Sol.pdf",
         "downloadText": "下载 Exercises_2_Sol.pdf"
       },
       {
         "name": "Exercises_3_Sol.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Investments/Exercises-2024fall/Exercises_3_Sol.pdf",
+        "downloadUrl": "/file/Investments/Exercises-2024fall/Exercises_3_Sol.pdf",
         "downloadText": "下载 Exercises_3_Sol.pdf"
       },
       {
         "name": "Lecture-1-Exercises.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Investments/Exercises-2024fall/Lecture-1-Exercises.pdf",
+        "downloadUrl": "/file/Investments/Exercises-2024fall/Lecture-1-Exercises.pdf",
         "downloadText": "下载 Lecture-1-Exercises.pdf"
       },
       {
         "name": "Lecture-2-Exercises.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Investments/Exercises-2024fall/Lecture-2-Exercises.pdf",
+        "downloadUrl": "/file/Investments/Exercises-2024fall/Lecture-2-Exercises.pdf",
         "downloadText": "下载 Lecture-2-Exercises.pdf"
       },
       {
         "name": "Lecture-3-Exercises.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Investments/Exercises-2024fall/Lecture-3-Exercises.pdf",
+        "downloadUrl": "/file/Investments/Exercises-2024fall/Lecture-3-Exercises.pdf",
         "downloadText": "下载 Lecture-3-Exercises.pdf"
       },
       {
         "name": "Lecture-4-Exercises.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Investments/Exercises-2024fall/Lecture-4-Exercises.pdf",
+        "downloadUrl": "/file/Investments/Exercises-2024fall/Lecture-4-Exercises.pdf",
         "downloadText": "下载 Lecture-4-Exercises.pdf"
       },
       {
         "name": "Lecture-5-Exercises_Sol.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Investments/Exercises-2024fall/Lecture-5-Exercises_Sol.pdf",
+        "downloadUrl": "/file/Investments/Exercises-2024fall/Lecture-5-Exercises_Sol.pdf",
         "downloadText": "下载 Lecture-5-Exercises_Sol.pdf"
       },
       {
         "name": "Lecture-5-Exercises.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Investments/Exercises-2024fall/Lecture-5-Exercises.pdf",
+        "downloadUrl": "/file/Investments/Exercises-2024fall/Lecture-5-Exercises.pdf",
         "downloadText": "下载 Lecture-5-Exercises.pdf"
       },
       {
         "name": "Lecture-6-Exercises_Sol.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Investments/Exercises-2024fall/Lecture-6-Exercises_Sol.pdf",
+        "downloadUrl": "/file/Investments/Exercises-2024fall/Lecture-6-Exercises_Sol.pdf",
         "downloadText": "下载 Lecture-6-Exercises_Sol.pdf"
       },
       {
         "name": "Lecture-6-Exercises.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Investments/Exercises-2024fall/Lecture-6-Exercises.pdf",
+        "downloadUrl": "/file/Investments/Exercises-2024fall/Lecture-6-Exercises.pdf",
         "downloadText": "下载 Lecture-6-Exercises.pdf"
       },
       {
         "name": "Lecture-7-Exercises_Sol.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Investments/Exercises-2024fall/Lecture-7-Exercises_Sol.pdf",
+        "downloadUrl": "/file/Investments/Exercises-2024fall/Lecture-7-Exercises_Sol.pdf",
         "downloadText": "下载 Lecture-7-Exercises_Sol.pdf"
       },
       {
         "name": "Lecture-7-Exercises.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Investments/Exercises-2024fall/Lecture-7-Exercises.pdf",
+        "downloadUrl": "/file/Investments/Exercises-2024fall/Lecture-7-Exercises.pdf",
         "downloadText": "下载 Lecture-7-Exercises.pdf"
       }
     ],
-    "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Investments/Exercises-2024fall/",
+    "downloadUrl": "/folder/Investments/Exercises-2024fall",
     "downloadText": "下载整个 Exercises-2024fall 文件夹 (ZIP格式)"
-  },
-  {
-    "name": "Project-24fall.pdf",
-    "type": "file",
-    "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Investments/Project-24fall.pdf",
-    "downloadText": "下载 Project-24fall.pdf"
   },
   {
     "name": "Quizs-2024fall",
@@ -126,29 +119,29 @@ const treeData = reactive([
       {
         "name": "Quiz_2024_Sol-(4).pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Investments/Quizs-2024fall/Quiz_2024_Sol-(4).pdf",
+        "downloadUrl": "/file/Investments/Quizs-2024fall/Quiz_2024_Sol-(4).pdf",
         "downloadText": "下载 Quiz_2024_Sol-(4).pdf"
       },
       {
         "name": "Quiz_2024-(4).pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Investments/Quizs-2024fall/Quiz_2024-(4).pdf",
+        "downloadUrl": "/file/Investments/Quizs-2024fall/Quiz_2024-(4).pdf",
         "downloadText": "下载 Quiz_2024-(4).pdf"
       },
       {
         "name": "Test_2024_Sol.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Investments/Quizs-2024fall/Test_2024_Sol.pdf",
+        "downloadUrl": "/file/Investments/Quizs-2024fall/Test_2024_Sol.pdf",
         "downloadText": "下载 Test_2024_Sol.pdf"
       },
       {
         "name": "Test_2024.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Investments/Quizs-2024fall/Test_2024.pdf",
+        "downloadUrl": "/file/Investments/Quizs-2024fall/Test_2024.pdf",
         "downloadText": "下载 Test_2024.pdf"
       }
     ],
-    "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Investments/Quizs-2024fall/",
+    "downloadUrl": "/folder/Investments/Quizs-2024fall",
     "downloadText": "下载整个 Quizs-2024fall 文件夹 (ZIP格式)"
   },
   {
@@ -159,127 +152,138 @@ const treeData = reactive([
       {
         "name": "Bodie_Investments_12e_PPT_CH01.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Investments/Slides-24fall/Bodie_Investments_12e_PPT_CH01.pdf",
+        "downloadUrl": "/file/Investments/Slides-24fall/Bodie_Investments_12e_PPT_CH01.pdf",
         "downloadText": "下载 Bodie_Investments_12e_PPT_CH01.pdf"
       },
       {
         "name": "Bodie_Investments_12e_PPT_CH02.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Investments/Slides-24fall/Bodie_Investments_12e_PPT_CH02.pdf",
+        "downloadUrl": "/file/Investments/Slides-24fall/Bodie_Investments_12e_PPT_CH02.pdf",
         "downloadText": "下载 Bodie_Investments_12e_PPT_CH02.pdf"
       },
       {
         "name": "Bodie_Investments_12e_PPT_CH03.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Investments/Slides-24fall/Bodie_Investments_12e_PPT_CH03.pdf",
+        "downloadUrl": "/file/Investments/Slides-24fall/Bodie_Investments_12e_PPT_CH03.pdf",
         "downloadText": "下载 Bodie_Investments_12e_PPT_CH03.pdf"
       },
       {
         "name": "Bodie_Investments_12e_PPT_CH04.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Investments/Slides-24fall/Bodie_Investments_12e_PPT_CH04.pdf",
+        "downloadUrl": "/file/Investments/Slides-24fall/Bodie_Investments_12e_PPT_CH04.pdf",
         "downloadText": "下载 Bodie_Investments_12e_PPT_CH04.pdf"
       },
       {
         "name": "Bodie_Investments_12e_PPT_CH05.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Investments/Slides-24fall/Bodie_Investments_12e_PPT_CH05.pdf",
+        "downloadUrl": "/file/Investments/Slides-24fall/Bodie_Investments_12e_PPT_CH05.pdf",
         "downloadText": "下载 Bodie_Investments_12e_PPT_CH05.pdf"
       },
       {
         "name": "Bodie_Investments_12e_PPT_CH06.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Investments/Slides-24fall/Bodie_Investments_12e_PPT_CH06.pdf",
+        "downloadUrl": "/file/Investments/Slides-24fall/Bodie_Investments_12e_PPT_CH06.pdf",
         "downloadText": "下载 Bodie_Investments_12e_PPT_CH06.pdf"
       },
       {
         "name": "Bodie_Investments_12e_PPT_CH07.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Investments/Slides-24fall/Bodie_Investments_12e_PPT_CH07.pdf",
+        "downloadUrl": "/file/Investments/Slides-24fall/Bodie_Investments_12e_PPT_CH07.pdf",
         "downloadText": "下载 Bodie_Investments_12e_PPT_CH07.pdf"
       },
       {
         "name": "Bodie_Investments_12e_PPT_CH08.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Investments/Slides-24fall/Bodie_Investments_12e_PPT_CH08.pdf",
+        "downloadUrl": "/file/Investments/Slides-24fall/Bodie_Investments_12e_PPT_CH08.pdf",
         "downloadText": "下载 Bodie_Investments_12e_PPT_CH08.pdf"
       },
       {
         "name": "Bodie_Investments_12e_PPT_CH09.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Investments/Slides-24fall/Bodie_Investments_12e_PPT_CH09.pdf",
+        "downloadUrl": "/file/Investments/Slides-24fall/Bodie_Investments_12e_PPT_CH09.pdf",
         "downloadText": "下载 Bodie_Investments_12e_PPT_CH09.pdf"
       },
       {
         "name": "Bodie_Investments_12e_PPT_CH10.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Investments/Slides-24fall/Bodie_Investments_12e_PPT_CH10.pdf",
+        "downloadUrl": "/file/Investments/Slides-24fall/Bodie_Investments_12e_PPT_CH10.pdf",
         "downloadText": "下载 Bodie_Investments_12e_PPT_CH10.pdf"
       },
       {
         "name": "Bodie_Investments_12e_PPT_CH11.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Investments/Slides-24fall/Bodie_Investments_12e_PPT_CH11.pdf",
+        "downloadUrl": "/file/Investments/Slides-24fall/Bodie_Investments_12e_PPT_CH11.pdf",
         "downloadText": "下载 Bodie_Investments_12e_PPT_CH11.pdf"
       },
       {
         "name": "Bodie_Investments_12e_PPT_CH14.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Investments/Slides-24fall/Bodie_Investments_12e_PPT_CH14.pdf",
+        "downloadUrl": "/file/Investments/Slides-24fall/Bodie_Investments_12e_PPT_CH14.pdf",
         "downloadText": "下载 Bodie_Investments_12e_PPT_CH14.pdf"
       },
       {
         "name": "Bodie_Investments_12e_PPT_CH15.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Investments/Slides-24fall/Bodie_Investments_12e_PPT_CH15.pdf",
+        "downloadUrl": "/file/Investments/Slides-24fall/Bodie_Investments_12e_PPT_CH15.pdf",
         "downloadText": "下载 Bodie_Investments_12e_PPT_CH15.pdf"
       },
       {
         "name": "Bodie_Investments_12e_PPT_CH16.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Investments/Slides-24fall/Bodie_Investments_12e_PPT_CH16.pdf",
+        "downloadUrl": "/file/Investments/Slides-24fall/Bodie_Investments_12e_PPT_CH16.pdf",
         "downloadText": "下载 Bodie_Investments_12e_PPT_CH16.pdf"
       },
       {
         "name": "Bodie_Investments_12e_PPT_CH17.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Investments/Slides-24fall/Bodie_Investments_12e_PPT_CH17.pdf",
+        "downloadUrl": "/file/Investments/Slides-24fall/Bodie_Investments_12e_PPT_CH17.pdf",
         "downloadText": "下载 Bodie_Investments_12e_PPT_CH17.pdf"
       },
       {
         "name": "Bodie_Investments_12e_PPT_CH18.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Investments/Slides-24fall/Bodie_Investments_12e_PPT_CH18.pdf",
+        "downloadUrl": "/file/Investments/Slides-24fall/Bodie_Investments_12e_PPT_CH18.pdf",
         "downloadText": "下载 Bodie_Investments_12e_PPT_CH18.pdf"
       },
       {
         "name": "Bodie_Investments_12e_PPT_CH19.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Investments/Slides-24fall/Bodie_Investments_12e_PPT_CH19.pdf",
+        "downloadUrl": "/file/Investments/Slides-24fall/Bodie_Investments_12e_PPT_CH19.pdf",
         "downloadText": "下载 Bodie_Investments_12e_PPT_CH19.pdf"
       }
     ],
-    "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Investments/Slides-24fall/",
+    "downloadUrl": "/folder/Investments/Slides-24fall",
     "downloadText": "下载整个 Slides-24fall 文件夹 (ZIP格式)"
+  },
+  {
+    "name": "Project-24fall.pdf",
+    "type": "file",
+    "downloadUrl": "/file/Investments/Project-24fall.pdf",
+    "downloadText": "下载 Project-24fall.pdf"
   }
 ])
+const courseDownloadUrl = '/folder/Investments'
 
 // 添加全局下载函数，方便调试
 if (typeof window !== 'undefined') {
-  window.downloadFile = async (url) => {
+  window.downloadFile = async (path) => {
     try {
+      const { hostname, port } = window.location;
+      const url = (!port || port === '80' || port === '443')
+        ? path
+        : `http://${hostname}:8787${path}`;
       const response = await fetch(url);
       if (!response.ok) throw new Error(`下载失败: ${response.status}`);
 
       const blob = await response.blob();
-      const downloadUrl = window.URL.createObjectURL(blob);
+      const blobUrl = window.URL.createObjectURL(blob);
       const a = document.createElement('a');
-      a.href = downloadUrl;
+      a.href = blobUrl;
       a.download = 'download';
       document.body.appendChild(a);
       a.click();
       document.body.removeChild(a);
-      window.URL.revokeObjectURL(downloadUrl);
+      window.URL.revokeObjectURL(blobUrl);
     } catch (error) {
       console.error('下载错误:', error);
       alert(`下载失败: ${error.message}`);
@@ -290,7 +294,7 @@ if (typeof window !== 'undefined') {
 
 <ClientOnly>
   <div class="tree-container">
-    <FileTree :data="treeData" />
+    <FileTree :data="treeData" :courseDownloadUrl="courseDownloadUrl" />
   </div>
 </ClientOnly>
 

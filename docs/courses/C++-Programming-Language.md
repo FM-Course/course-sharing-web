@@ -12,7 +12,6 @@ editLink: false
 ::: tip 下载说明
 - 点击文件旁边的 **"下载"** 按钮下载单个文件
 - 点击文件夹旁边的 **"下载文件夹"** 按钮下载整个文件夹（ZIP格式）
-- CloudFlare 的云服务在国内可能访问不畅，建议搭配科学上网食用本项目
 :::
 
 <script setup>
@@ -27,54 +26,48 @@ const treeData = reactive([
       {
         "name": "Assignment-2.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/C%2B%2B-Programming-Language/Assignment-2023fall/Assignment-2.pdf",
+        "downloadUrl": "/file/C%2B%2B-Programming-Language/Assignment-2023fall/Assignment-2.pdf",
         "downloadText": "下载 Assignment-2.pdf"
       },
       {
         "name": "Assignment-3.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/C%2B%2B-Programming-Language/Assignment-2023fall/Assignment-3.pdf",
+        "downloadUrl": "/file/C%2B%2B-Programming-Language/Assignment-2023fall/Assignment-3.pdf",
         "downloadText": "下载 Assignment-3.pdf"
       },
       {
         "name": "Assignment-4.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/C%2B%2B-Programming-Language/Assignment-2023fall/Assignment-4.pdf",
+        "downloadUrl": "/file/C%2B%2B-Programming-Language/Assignment-2023fall/Assignment-4.pdf",
         "downloadText": "下载 Assignment-4.pdf"
       },
       {
         "name": "Assignment-5.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/C%2B%2B-Programming-Language/Assignment-2023fall/Assignment-5.pdf",
+        "downloadUrl": "/file/C%2B%2B-Programming-Language/Assignment-2023fall/Assignment-5.pdf",
         "downloadText": "下载 Assignment-5.pdf"
       },
       {
         "name": "Assignment03-Part2_0123456789-V2.docx",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/C%2B%2B-Programming-Language/Assignment-2023fall/Assignment03-Part2_0123456789-V2.docx",
+        "downloadUrl": "/file/C%2B%2B-Programming-Language/Assignment-2023fall/Assignment03-Part2_0123456789-V2.docx",
         "downloadText": "下载 Assignment03-Part2_0123456789-V2.docx"
       },
       {
         "name": "assignment1.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/C%2B%2B-Programming-Language/Assignment-2023fall/assignment1.pdf",
+        "downloadUrl": "/file/C%2B%2B-Programming-Language/Assignment-2023fall/assignment1.pdf",
         "downloadText": "下载 assignment1.pdf"
       },
       {
         "name": "Assignment4_Part2_s230018044.docx",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/C%2B%2B-Programming-Language/Assignment-2023fall/Assignment4_Part2_s230018044.docx",
+        "downloadUrl": "/file/C%2B%2B-Programming-Language/Assignment-2023fall/Assignment4_Part2_s230018044.docx",
         "downloadText": "下载 Assignment4_Part2_s230018044.docx"
       }
     ],
-    "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/C%2B%2B-Programming-Language/Assignment-2023fall/",
+    "downloadUrl": "/folder/C%2B%2B-Programming-Language/Assignment-2023fall",
     "downloadText": "下载整个 Assignment-2023fall 文件夹 (ZIP格式)"
-  },
-  {
-    "name": "Project-Description-2023fall.pdf",
-    "type": "file",
-    "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/C%2B%2B-Programming-Language/Project-Description-2023fall.pdf",
-    "downloadText": "下载 Project-Description-2023fall.pdf"
   },
   {
     "name": "Slides-2023fall",
@@ -84,85 +77,96 @@ const treeData = reactive([
       {
         "name": "Introduction.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/C%2B%2B-Programming-Language/Slides-2023fall/Introduction.pdf",
+        "downloadUrl": "/file/C%2B%2B-Programming-Language/Slides-2023fall/Introduction.pdf",
         "downloadText": "下载 Introduction.pdf"
       },
       {
         "name": "Lecture1_intro_c++.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/C%2B%2B-Programming-Language/Slides-2023fall/Lecture1_intro_c%2B%2B.pdf",
+        "downloadUrl": "/file/C%2B%2B-Programming-Language/Slides-2023fall/Lecture1_intro_c%2B%2B.pdf",
         "downloadText": "下载 Lecture1_intro_c++.pdf"
       },
       {
         "name": "Lecture2-Primary_Data_Types_and_Variables.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/C%2B%2B-Programming-Language/Slides-2023fall/Lecture2-Primary_Data_Types_and_Variables.pdf",
+        "downloadUrl": "/file/C%2B%2B-Programming-Language/Slides-2023fall/Lecture2-Primary_Data_Types_and_Variables.pdf",
         "downloadText": "下载 Lecture2-Primary_Data_Types_and_Variables.pdf"
       },
       {
         "name": "Lecture3-Expression.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/C%2B%2B-Programming-Language/Slides-2023fall/Lecture3-Expression.pdf",
+        "downloadUrl": "/file/C%2B%2B-Programming-Language/Slides-2023fall/Lecture3-Expression.pdf",
         "downloadText": "下载 Lecture3-Expression.pdf"
       },
       {
         "name": "Lecture4-Decision_making.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/C%2B%2B-Programming-Language/Slides-2023fall/Lecture4-Decision_making.pdf",
+        "downloadUrl": "/file/C%2B%2B-Programming-Language/Slides-2023fall/Lecture4-Decision_making.pdf",
         "downloadText": "下载 Lecture4-Decision_making.pdf"
       },
       {
         "name": "Lecture5-Looping.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/C%2B%2B-Programming-Language/Slides-2023fall/Lecture5-Looping.pdf",
+        "downloadUrl": "/file/C%2B%2B-Programming-Language/Slides-2023fall/Lecture5-Looping.pdf",
         "downloadText": "下载 Lecture5-Looping.pdf"
       },
       {
         "name": "Lecture6-Array-String-Vector-Structure.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/C%2B%2B-Programming-Language/Slides-2023fall/Lecture6-Array-String-Vector-Structure.pdf",
+        "downloadUrl": "/file/C%2B%2B-Programming-Language/Slides-2023fall/Lecture6-Array-String-Vector-Structure.pdf",
         "downloadText": "下载 Lecture6-Array-String-Vector-Structure.pdf"
       },
       {
         "name": "Lecture7-Pointer-Reference.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/C%2B%2B-Programming-Language/Slides-2023fall/Lecture7-Pointer-Reference.pdf",
+        "downloadUrl": "/file/C%2B%2B-Programming-Language/Slides-2023fall/Lecture7-Pointer-Reference.pdf",
         "downloadText": "下载 Lecture7-Pointer-Reference.pdf"
       },
       {
         "name": "Lecture8-Functions.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/C%2B%2B-Programming-Language/Slides-2023fall/Lecture8-Functions.pdf",
+        "downloadUrl": "/file/C%2B%2B-Programming-Language/Slides-2023fall/Lecture8-Functions.pdf",
         "downloadText": "下载 Lecture8-Functions.pdf"
       },
       {
         "name": "Lecture9-Classes-Objects.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/C%2B%2B-Programming-Language/Slides-2023fall/Lecture9-Classes-Objects.pdf",
+        "downloadUrl": "/file/C%2B%2B-Programming-Language/Slides-2023fall/Lecture9-Classes-Objects.pdf",
         "downloadText": "下载 Lecture9-Classes-Objects.pdf"
       }
     ],
-    "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/C%2B%2B-Programming-Language/Slides-2023fall/",
+    "downloadUrl": "/folder/C%2B%2B-Programming-Language/Slides-2023fall",
     "downloadText": "下载整个 Slides-2023fall 文件夹 (ZIP格式)"
+  },
+  {
+    "name": "Project-Description-2023fall.pdf",
+    "type": "file",
+    "downloadUrl": "/file/C%2B%2B-Programming-Language/Project-Description-2023fall.pdf",
+    "downloadText": "下载 Project-Description-2023fall.pdf"
   }
 ])
+const courseDownloadUrl = '/folder/C%2B%2B-Programming-Language'
 
 // 添加全局下载函数，方便调试
 if (typeof window !== 'undefined') {
-  window.downloadFile = async (url) => {
+  window.downloadFile = async (path) => {
     try {
+      const { hostname, port } = window.location;
+      const url = (!port || port === '80' || port === '443')
+        ? path
+        : `http://${hostname}:8787${path}`;
       const response = await fetch(url);
       if (!response.ok) throw new Error(`下载失败: ${response.status}`);
 
       const blob = await response.blob();
-      const downloadUrl = window.URL.createObjectURL(blob);
+      const blobUrl = window.URL.createObjectURL(blob);
       const a = document.createElement('a');
-      a.href = downloadUrl;
+      a.href = blobUrl;
       a.download = 'download';
       document.body.appendChild(a);
       a.click();
       document.body.removeChild(a);
-      window.URL.revokeObjectURL(downloadUrl);
+      window.URL.revokeObjectURL(blobUrl);
     } catch (error) {
       console.error('下载错误:', error);
       alert(`下载失败: ${error.message}`);
@@ -173,7 +177,7 @@ if (typeof window !== 'undefined') {
 
 <ClientOnly>
   <div class="tree-container">
-    <FileTree :data="treeData" />
+    <FileTree :data="treeData" :courseDownloadUrl="courseDownloadUrl" />
   </div>
 </ClientOnly>
 

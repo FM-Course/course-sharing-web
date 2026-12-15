@@ -12,7 +12,6 @@ editLink: false
 ::: tip 下载说明
 - 点击文件旁边的 **"下载"** 按钮下载单个文件
 - 点击文件夹旁边的 **"下载文件夹"** 按钮下载整个文件夹（ZIP格式）
-- CloudFlare 的云服务在国内可能访问不畅，建议搭配科学上网食用本项目
 :::
 
 <script setup>
@@ -32,35 +31,35 @@ const treeData = reactive([
           {
             "name": "Appendix1(1).png",
             "type": "file",
-            "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Risk-Management-in-Finance/Assignment-2025spring/Assignment-1/Appendix1(1).png",
+            "downloadUrl": "/file/Risk-Management-in-Finance/Assignment-2025spring/Assignment-1/Appendix1(1).png",
             "downloadText": "下载 Appendix1(1).png"
           },
           {
             "name": "Appendix2(1).png",
             "type": "file",
-            "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Risk-Management-in-Finance/Assignment-2025spring/Assignment-1/Appendix2(1).png",
+            "downloadUrl": "/file/Risk-Management-in-Finance/Assignment-2025spring/Assignment-1/Appendix2(1).png",
             "downloadText": "下载 Appendix2(1).png"
           },
           {
             "name": "Appendix3(1).png",
             "type": "file",
-            "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Risk-Management-in-Finance/Assignment-2025spring/Assignment-1/Appendix3(1).png",
+            "downloadUrl": "/file/Risk-Management-in-Finance/Assignment-2025spring/Assignment-1/Appendix3(1).png",
             "downloadText": "下载 Appendix3(1).png"
           },
           {
             "name": "FRM_Assignment-1---Solutions_Update.pdf",
             "type": "file",
-            "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Risk-Management-in-Finance/Assignment-2025spring/Assignment-1/FRM_Assignment-1---Solutions_Update.pdf",
+            "downloadUrl": "/file/Risk-Management-in-Finance/Assignment-2025spring/Assignment-1/FRM_Assignment-1---Solutions_Update.pdf",
             "downloadText": "下载 FRM_Assignment-1---Solutions_Update.pdf"
           },
           {
             "name": "FRM_Assignment-1(1).pdf",
             "type": "file",
-            "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Risk-Management-in-Finance/Assignment-2025spring/Assignment-1/FRM_Assignment-1(1).pdf",
+            "downloadUrl": "/file/Risk-Management-in-Finance/Assignment-2025spring/Assignment-1/FRM_Assignment-1(1).pdf",
             "downloadText": "下载 FRM_Assignment-1(1).pdf"
           }
         ],
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Risk-Management-in-Finance/Assignment-2025spring/Assignment-1/",
+        "downloadUrl": "/folder/Risk-Management-in-Finance/Assignment-2025spring/Assignment-1",
         "downloadText": "下载整个 Assignment-1 文件夹 (ZIP格式)"
       },
       {
@@ -71,23 +70,23 @@ const treeData = reactive([
           {
             "name": "FRM_Assignment-2_sol.pdf",
             "type": "file",
-            "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Risk-Management-in-Finance/Assignment-2025spring/Assignment-2/FRM_Assignment-2_sol.pdf",
+            "downloadUrl": "/file/Risk-Management-in-Finance/Assignment-2025spring/Assignment-2/FRM_Assignment-2_sol.pdf",
             "downloadText": "下载 FRM_Assignment-2_sol.pdf"
           },
           {
             "name": "FRM_Assignment-2(1).pdf",
             "type": "file",
-            "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Risk-Management-in-Finance/Assignment-2025spring/Assignment-2/FRM_Assignment-2(1).pdf",
+            "downloadUrl": "/file/Risk-Management-in-Finance/Assignment-2025spring/Assignment-2/FRM_Assignment-2(1).pdf",
             "downloadText": "下载 FRM_Assignment-2(1).pdf"
           },
           {
             "name": "微信截图_20250412171320.png",
             "type": "file",
-            "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Risk-Management-in-Finance/Assignment-2025spring/Assignment-2/%E5%BE%AE%E4%BF%A1%E6%88%AA%E5%9B%BE_20250412171320.png",
+            "downloadUrl": "/file/Risk-Management-in-Finance/Assignment-2025spring/Assignment-2/%E5%BE%AE%E4%BF%A1%E6%88%AA%E5%9B%BE_20250412171320.png",
             "downloadText": "下载 微信截图_20250412171320.png"
           }
         ],
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Risk-Management-in-Finance/Assignment-2025spring/Assignment-2/",
+        "downloadUrl": "/folder/Risk-Management-in-Finance/Assignment-2025spring/Assignment-2",
         "downloadText": "下载整个 Assignment-2 文件夹 (ZIP格式)"
       },
       {
@@ -98,51 +97,51 @@ const treeData = reactive([
           {
             "name": "code.png",
             "type": "file",
-            "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Risk-Management-in-Finance/Assignment-2025spring/Assignment-3/code.png",
+            "downloadUrl": "/file/Risk-Management-in-Finance/Assignment-2025spring/Assignment-3/code.png",
             "downloadText": "下载 code.png"
           },
           {
             "name": "FRM_Assignment-3.pdf",
             "type": "file",
-            "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Risk-Management-in-Finance/Assignment-2025spring/Assignment-3/FRM_Assignment-3.pdf",
+            "downloadUrl": "/file/Risk-Management-in-Finance/Assignment-2025spring/Assignment-3/FRM_Assignment-3.pdf",
             "downloadText": "下载 FRM_Assignment-3.pdf"
           },
           {
             "name": "FRM3.py",
             "type": "file",
-            "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Risk-Management-in-Finance/Assignment-2025spring/Assignment-3/FRM3.py",
+            "downloadUrl": "/file/Risk-Management-in-Finance/Assignment-2025spring/Assignment-3/FRM3.py",
             "downloadText": "下载 FRM3.py"
           },
           {
             "name": "historical.png",
             "type": "file",
-            "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Risk-Management-in-Finance/Assignment-2025spring/Assignment-3/historical.png",
+            "downloadUrl": "/file/Risk-Management-in-Finance/Assignment-2025spring/Assignment-3/historical.png",
             "downloadText": "下载 historical.png"
           },
           {
             "name": "NASDAQ.csv",
             "type": "file",
-            "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Risk-Management-in-Finance/Assignment-2025spring/Assignment-3/NASDAQ.csv",
+            "downloadUrl": "/file/Risk-Management-in-Finance/Assignment-2025spring/Assignment-3/NASDAQ.csv",
             "downloadText": "下载 NASDAQ.csv"
           },
           {
             "name": "NASDAQ.xlsx",
             "type": "file",
-            "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Risk-Management-in-Finance/Assignment-2025spring/Assignment-3/NASDAQ.xlsx",
+            "downloadUrl": "/file/Risk-Management-in-Finance/Assignment-2025spring/Assignment-3/NASDAQ.xlsx",
             "downloadText": "下载 NASDAQ.xlsx"
           },
           {
             "name": "vol.png",
             "type": "file",
-            "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Risk-Management-in-Finance/Assignment-2025spring/Assignment-3/vol.png",
+            "downloadUrl": "/file/Risk-Management-in-Finance/Assignment-2025spring/Assignment-3/vol.png",
             "downloadText": "下载 vol.png"
           }
         ],
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Risk-Management-in-Finance/Assignment-2025spring/Assignment-3/",
+        "downloadUrl": "/folder/Risk-Management-in-Finance/Assignment-2025spring/Assignment-3",
         "downloadText": "下载整个 Assignment-3 文件夹 (ZIP格式)"
       }
     ],
-    "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Risk-Management-in-Finance/Assignment-2025spring/",
+    "downloadUrl": "/folder/Risk-Management-in-Finance/Assignment-2025spring",
     "downloadText": "下载整个 Assignment-2025spring 文件夹 (ZIP格式)"
   },
   {
@@ -153,17 +152,17 @@ const treeData = reactive([
       {
         "name": "Project-instruction.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Risk-Management-in-Finance/Project-25spring/Project-instruction.pdf",
+        "downloadUrl": "/file/Risk-Management-in-Finance/Project-25spring/Project-instruction.pdf",
         "downloadText": "下载 Project-instruction.pdf"
       },
       {
         "name": "Topic.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Risk-Management-in-Finance/Project-25spring/Topic.pdf",
+        "downloadUrl": "/file/Risk-Management-in-Finance/Project-25spring/Topic.pdf",
         "downloadText": "下载 Topic.pdf"
       }
     ],
-    "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Risk-Management-in-Finance/Project-25spring/",
+    "downloadUrl": "/folder/Risk-Management-in-Finance/Project-25spring",
     "downloadText": "下载整个 Project-25spring 文件夹 (ZIP格式)"
   },
   {
@@ -174,67 +173,72 @@ const treeData = reactive([
       {
         "name": "RM_Ch3-Market-Risk-II_Volatility.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Risk-Management-in-Finance/Slides-25spring/RM_Ch3-Market-Risk-II_Volatility.pdf",
+        "downloadUrl": "/file/Risk-Management-in-Finance/Slides-25spring/RM_Ch3-Market-Risk-II_Volatility.pdf",
         "downloadText": "下载 RM_Ch3-Market-Risk-II_Volatility.pdf"
       },
       {
         "name": "RM_Ch4_Market_Risk_III_VaR_and_ES.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Risk-Management-in-Finance/Slides-25spring/RM_Ch4_Market_Risk_III_VaR_and_ES.pdf",
+        "downloadUrl": "/file/Risk-Management-in-Finance/Slides-25spring/RM_Ch4_Market_Risk_III_VaR_and_ES.pdf",
         "downloadText": "下载 RM_Ch4_Market_Risk_III_VaR_and_ES.pdf"
       },
       {
         "name": "RM_Ch5_Historical-Simulation-and-Model-Building-Approach.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Risk-Management-in-Finance/Slides-25spring/RM_Ch5_Historical-Simulation-and-Model-Building-Approach.pdf",
+        "downloadUrl": "/file/Risk-Management-in-Finance/Slides-25spring/RM_Ch5_Historical-Simulation-and-Model-Building-Approach.pdf",
         "downloadText": "下载 RM_Ch5_Historical-Simulation-and-Model-Building-Approach.pdf"
       },
       {
         "name": "RM_Ch7_Credit_Risk.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Risk-Management-in-Finance/Slides-25spring/RM_Ch7_Credit_Risk.pdf",
+        "downloadUrl": "/file/Risk-Management-in-Finance/Slides-25spring/RM_Ch7_Credit_Risk.pdf",
         "downloadText": "下载 RM_Ch7_Credit_Risk.pdf"
       },
       {
         "name": "RM_Ch8_Economic-Capital-and-RAROC.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Risk-Management-in-Finance/Slides-25spring/RM_Ch8_Economic-Capital-and-RAROC.pdf",
+        "downloadUrl": "/file/Risk-Management-in-Finance/Slides-25spring/RM_Ch8_Economic-Capital-and-RAROC.pdf",
         "downloadText": "下载 RM_Ch8_Economic-Capital-and-RAROC.pdf"
       },
       {
         "name": "RM_Chap.-1.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Risk-Management-in-Finance/Slides-25spring/RM_Chap.-1.pdf",
+        "downloadUrl": "/file/Risk-Management-in-Finance/Slides-25spring/RM_Chap.-1.pdf",
         "downloadText": "下载 RM_Chap.-1.pdf"
       },
       {
         "name": "RM_Lecture_2.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Risk-Management-in-Finance/Slides-25spring/RM_Lecture_2.pdf",
+        "downloadUrl": "/file/Risk-Management-in-Finance/Slides-25spring/RM_Lecture_2.pdf",
         "downloadText": "下载 RM_Lecture_2.pdf"
       }
     ],
-    "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Risk-Management-in-Finance/Slides-25spring/",
+    "downloadUrl": "/folder/Risk-Management-in-Finance/Slides-25spring",
     "downloadText": "下载整个 Slides-25spring 文件夹 (ZIP格式)"
   }
 ])
+const courseDownloadUrl = '/folder/Risk-Management-in-Finance'
 
 // 添加全局下载函数，方便调试
 if (typeof window !== 'undefined') {
-  window.downloadFile = async (url) => {
+  window.downloadFile = async (path) => {
     try {
+      const { hostname, port } = window.location;
+      const url = (!port || port === '80' || port === '443')
+        ? path
+        : `http://${hostname}:8787${path}`;
       const response = await fetch(url);
       if (!response.ok) throw new Error(`下载失败: ${response.status}`);
 
       const blob = await response.blob();
-      const downloadUrl = window.URL.createObjectURL(blob);
+      const blobUrl = window.URL.createObjectURL(blob);
       const a = document.createElement('a');
-      a.href = downloadUrl;
+      a.href = blobUrl;
       a.download = 'download';
       document.body.appendChild(a);
       a.click();
       document.body.removeChild(a);
-      window.URL.revokeObjectURL(downloadUrl);
+      window.URL.revokeObjectURL(blobUrl);
     } catch (error) {
       console.error('下载错误:', error);
       alert(`下载失败: ${error.message}`);
@@ -245,7 +249,7 @@ if (typeof window !== 'undefined') {
 
 <ClientOnly>
   <div class="tree-container">
-    <FileTree :data="treeData" />
+    <FileTree :data="treeData" :courseDownloadUrl="courseDownloadUrl" />
   </div>
 </ClientOnly>
 

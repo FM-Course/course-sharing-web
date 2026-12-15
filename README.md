@@ -34,6 +34,6 @@ Issue、PR、纠错、资料、选课/考试攻略，完全欢迎！来自大家
 ## 致谢
 本项目受[浙江大学课程攻略共享计划](https://qsctech.github.io/zju-icicles/)与[清华大学计算机系课程攻略](https://rekcarc-tsc-uht.readthedocs.io/en/latest/)的启发，在此表示感谢！
 
-请参阅[致谢名单](./docs/thanks.md)
+请参阅[致谢名单](./docs/thanks/index.md)
 
 如果你觉得这个项目对你有帮助，还请您不吝点颗star⭐

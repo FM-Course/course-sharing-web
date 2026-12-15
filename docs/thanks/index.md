@@ -10,9 +10,6 @@
 
 请联系我们了解具体参与方式：
 - **Email**: fm-course@outlook.com
-- **GitHub**: [项目仓库](https://github.com/FM-Course/course-sharing-web)
-
-
 
 **再次感谢所有支持本项目的朋友们！**
 

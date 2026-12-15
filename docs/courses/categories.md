@@ -33,8 +33,8 @@
 - **[Complex Analysis](../courses/Complex-Analysis.md)** - MATH4093 (30 个文件)
 - **[Partial Differential Equations](../courses/Partial-Differential-Equations.md)** - MATH3033 (20 个文件)
 - **[Optimization](../courses/Optimization.md)** - OR4023 (24 个文件)
+- **[Numerical and Simulation Techniques in Finance](../courses/Numerical-and-Simulation-Techniques-in-Finance.md)** - FINM4053 (20 个文件)
 - **[Advanced Probability](../courses/Advanced-Probability.md)** - STAT2023 (20 个文件)
-- **[Numerical and Simulation Techniques in Finance](../courses/Numerical-and-Simulation-Techniques-in-Finance.md)** - STAT2023 (20 个文件)
 
 ## General Education (1)
 

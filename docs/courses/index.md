@@ -30,7 +30,7 @@
 | [Complex Analysis](Complex-Analysis.md) | MATH4093 | Major Elective | 30 |
 | [Partial Differential Equations](Partial-Differential-Equations.md) | MATH3033 | Major Elective | 20 |
 | [Optimization](Optimization.md) | OR4023 | Major Elective | 24 |
+| [Numerical and Simulation Techniques in Finance](Numerical-and-Simulation-Techniques-in-Finance.md) | FINM4053 | Major Elective | 20 |
 | [Advanced Probability](Advanced-Probability.md) | STAT2023 | Major Elective | 20 |
-| [Numerical and Simulation Techniques in Finance](Numerical-and-Simulation-Techniques-in-Finance.md) | STAT2023 | Major Elective | 20 |
 | [Investment Practice](Investment-Practice.md) | GCAP3193 | General Education | 125 |
 | [选课攻略](选课攻略.md) | - | Other Materials | 2 |

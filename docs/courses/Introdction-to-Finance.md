@@ -12,7 +12,6 @@ editLink: false
 ::: tip 下载说明
 - 点击文件旁边的 **"下载"** 按钮下载单个文件
 - 点击文件夹旁边的 **"下载文件夹"** 按钮下载整个文件夹（ZIP格式）
-- CloudFlare 的云服务在国内可能访问不畅，建议搭配科学上网食用本项目
 :::
 
 <script setup>
@@ -27,113 +26,113 @@ const treeData = reactive([
       {
         "name": "Chapter-10-Exercises_Sol.docx",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Introdction-to-Finance/Exercises-2023fall/Chapter-10-Exercises_Sol.docx",
+        "downloadUrl": "/file/Introdction-to-Finance/Exercises-2023fall/Chapter-10-Exercises_Sol.docx",
         "downloadText": "下载 Chapter-10-Exercises_Sol.docx"
       },
       {
         "name": "Chapter-10-Exercises.docx",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Introdction-to-Finance/Exercises-2023fall/Chapter-10-Exercises.docx",
+        "downloadUrl": "/file/Introdction-to-Finance/Exercises-2023fall/Chapter-10-Exercises.docx",
         "downloadText": "下载 Chapter-10-Exercises.docx"
       },
       {
         "name": "Chapter-2-Exercises_Sol.docx",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Introdction-to-Finance/Exercises-2023fall/Chapter-2-Exercises_Sol.docx",
+        "downloadUrl": "/file/Introdction-to-Finance/Exercises-2023fall/Chapter-2-Exercises_Sol.docx",
         "downloadText": "下载 Chapter-2-Exercises_Sol.docx"
       },
       {
         "name": "Chapter-2-Exercises.docx",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Introdction-to-Finance/Exercises-2023fall/Chapter-2-Exercises.docx",
+        "downloadUrl": "/file/Introdction-to-Finance/Exercises-2023fall/Chapter-2-Exercises.docx",
         "downloadText": "下载 Chapter-2-Exercises.docx"
       },
       {
         "name": "Chapter-3-Exercises_Sol.docx",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Introdction-to-Finance/Exercises-2023fall/Chapter-3-Exercises_Sol.docx",
+        "downloadUrl": "/file/Introdction-to-Finance/Exercises-2023fall/Chapter-3-Exercises_Sol.docx",
         "downloadText": "下载 Chapter-3-Exercises_Sol.docx"
       },
       {
         "name": "Chapter-3-Exercises.docx",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Introdction-to-Finance/Exercises-2023fall/Chapter-3-Exercises.docx",
+        "downloadUrl": "/file/Introdction-to-Finance/Exercises-2023fall/Chapter-3-Exercises.docx",
         "downloadText": "下载 Chapter-3-Exercises.docx"
       },
       {
         "name": "Chapter-4-Exercises_Sol.docx",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Introdction-to-Finance/Exercises-2023fall/Chapter-4-Exercises_Sol.docx",
+        "downloadUrl": "/file/Introdction-to-Finance/Exercises-2023fall/Chapter-4-Exercises_Sol.docx",
         "downloadText": "下载 Chapter-4-Exercises_Sol.docx"
       },
       {
         "name": "Chapter-4-Exercises.docx",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Introdction-to-Finance/Exercises-2023fall/Chapter-4-Exercises.docx",
+        "downloadUrl": "/file/Introdction-to-Finance/Exercises-2023fall/Chapter-4-Exercises.docx",
         "downloadText": "下载 Chapter-4-Exercises.docx"
       },
       {
         "name": "Chapter-5-Exercises-v2_Sol.docx",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Introdction-to-Finance/Exercises-2023fall/Chapter-5-Exercises-v2_Sol.docx",
+        "downloadUrl": "/file/Introdction-to-Finance/Exercises-2023fall/Chapter-5-Exercises-v2_Sol.docx",
         "downloadText": "下载 Chapter-5-Exercises-v2_Sol.docx"
       },
       {
         "name": "Chapter-5-Exercises-v2.docx",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Introdction-to-Finance/Exercises-2023fall/Chapter-5-Exercises-v2.docx",
+        "downloadUrl": "/file/Introdction-to-Finance/Exercises-2023fall/Chapter-5-Exercises-v2.docx",
         "downloadText": "下载 Chapter-5-Exercises-v2.docx"
       },
       {
         "name": "Chapter-6-Exercises_Sol.docx",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Introdction-to-Finance/Exercises-2023fall/Chapter-6-Exercises_Sol.docx",
+        "downloadUrl": "/file/Introdction-to-Finance/Exercises-2023fall/Chapter-6-Exercises_Sol.docx",
         "downloadText": "下载 Chapter-6-Exercises_Sol.docx"
       },
       {
         "name": "Chapter-6-Exercises.docx",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Introdction-to-Finance/Exercises-2023fall/Chapter-6-Exercises.docx",
+        "downloadUrl": "/file/Introdction-to-Finance/Exercises-2023fall/Chapter-6-Exercises.docx",
         "downloadText": "下载 Chapter-6-Exercises.docx"
       },
       {
         "name": "Chapter-7-Exercises_Sol-updated.docx",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Introdction-to-Finance/Exercises-2023fall/Chapter-7-Exercises_Sol-updated.docx",
+        "downloadUrl": "/file/Introdction-to-Finance/Exercises-2023fall/Chapter-7-Exercises_Sol-updated.docx",
         "downloadText": "下载 Chapter-7-Exercises_Sol-updated.docx"
       },
       {
         "name": "Chapter-7-Exercises.docx",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Introdction-to-Finance/Exercises-2023fall/Chapter-7-Exercises.docx",
+        "downloadUrl": "/file/Introdction-to-Finance/Exercises-2023fall/Chapter-7-Exercises.docx",
         "downloadText": "下载 Chapter-7-Exercises.docx"
       },
       {
         "name": "Chapter-8-Exercises_Sol.docx",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Introdction-to-Finance/Exercises-2023fall/Chapter-8-Exercises_Sol.docx",
+        "downloadUrl": "/file/Introdction-to-Finance/Exercises-2023fall/Chapter-8-Exercises_Sol.docx",
         "downloadText": "下载 Chapter-8-Exercises_Sol.docx"
       },
       {
         "name": "Chapter-8-Exercises.docx",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Introdction-to-Finance/Exercises-2023fall/Chapter-8-Exercises.docx",
+        "downloadUrl": "/file/Introdction-to-Finance/Exercises-2023fall/Chapter-8-Exercises.docx",
         "downloadText": "下载 Chapter-8-Exercises.docx"
       },
       {
         "name": "Chapter-9-Exercises_Sol.docx",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Introdction-to-Finance/Exercises-2023fall/Chapter-9-Exercises_Sol.docx",
+        "downloadUrl": "/file/Introdction-to-Finance/Exercises-2023fall/Chapter-9-Exercises_Sol.docx",
         "downloadText": "下载 Chapter-9-Exercises_Sol.docx"
       },
       {
         "name": "Chapter-9-Exercises.docx",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Introdction-to-Finance/Exercises-2023fall/Chapter-9-Exercises.docx",
+        "downloadUrl": "/file/Introdction-to-Finance/Exercises-2023fall/Chapter-9-Exercises.docx",
         "downloadText": "下载 Chapter-9-Exercises.docx"
       }
     ],
-    "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Introdction-to-Finance/Exercises-2023fall/",
+    "downloadUrl": "/folder/Introdction-to-Finance/Exercises-2023fall",
     "downloadText": "下载整个 Exercises-2023fall 文件夹 (ZIP格式)"
   },
   {
@@ -144,85 +143,90 @@ const treeData = reactive([
       {
         "name": "Chapter-01.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Introdction-to-Finance/Slides-2023fall/Chapter-01.pdf",
+        "downloadUrl": "/file/Introdction-to-Finance/Slides-2023fall/Chapter-01.pdf",
         "downloadText": "下载 Chapter-01.pdf"
       },
       {
         "name": "Chapter-02.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Introdction-to-Finance/Slides-2023fall/Chapter-02.pdf",
+        "downloadUrl": "/file/Introdction-to-Finance/Slides-2023fall/Chapter-02.pdf",
         "downloadText": "下载 Chapter-02.pdf"
       },
       {
         "name": "Chapter-03.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Introdction-to-Finance/Slides-2023fall/Chapter-03.pdf",
+        "downloadUrl": "/file/Introdction-to-Finance/Slides-2023fall/Chapter-03.pdf",
         "downloadText": "下载 Chapter-03.pdf"
       },
       {
         "name": "Chapter-04.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Introdction-to-Finance/Slides-2023fall/Chapter-04.pdf",
+        "downloadUrl": "/file/Introdction-to-Finance/Slides-2023fall/Chapter-04.pdf",
         "downloadText": "下载 Chapter-04.pdf"
       },
       {
         "name": "Chapter-05.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Introdction-to-Finance/Slides-2023fall/Chapter-05.pdf",
+        "downloadUrl": "/file/Introdction-to-Finance/Slides-2023fall/Chapter-05.pdf",
         "downloadText": "下载 Chapter-05.pdf"
       },
       {
         "name": "Chapter-06.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Introdction-to-Finance/Slides-2023fall/Chapter-06.pdf",
+        "downloadUrl": "/file/Introdction-to-Finance/Slides-2023fall/Chapter-06.pdf",
         "downloadText": "下载 Chapter-06.pdf"
       },
       {
         "name": "Chapter-07.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Introdction-to-Finance/Slides-2023fall/Chapter-07.pdf",
+        "downloadUrl": "/file/Introdction-to-Finance/Slides-2023fall/Chapter-07.pdf",
         "downloadText": "下载 Chapter-07.pdf"
       },
       {
         "name": "Chapter-08.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Introdction-to-Finance/Slides-2023fall/Chapter-08.pdf",
+        "downloadUrl": "/file/Introdction-to-Finance/Slides-2023fall/Chapter-08.pdf",
         "downloadText": "下载 Chapter-08.pdf"
       },
       {
         "name": "Chapter-10.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Introdction-to-Finance/Slides-2023fall/Chapter-10.pdf",
+        "downloadUrl": "/file/Introdction-to-Finance/Slides-2023fall/Chapter-10.pdf",
         "downloadText": "下载 Chapter-10.pdf"
       },
       {
         "name": "Chapter-13.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Introdction-to-Finance/Slides-2023fall/Chapter-13.pdf",
+        "downloadUrl": "/file/Introdction-to-Finance/Slides-2023fall/Chapter-13.pdf",
         "downloadText": "下载 Chapter-13.pdf"
       }
     ],
-    "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Introdction-to-Finance/Slides-2023fall/",
+    "downloadUrl": "/folder/Introdction-to-Finance/Slides-2023fall",
     "downloadText": "下载整个 Slides-2023fall 文件夹 (ZIP格式)"
   }
 ])
+const courseDownloadUrl = '/folder/Introdction-to-Finance'
 
 // 添加全局下载函数，方便调试
 if (typeof window !== 'undefined') {
-  window.downloadFile = async (url) => {
+  window.downloadFile = async (path) => {
     try {
+      const { hostname, port } = window.location;
+      const url = (!port || port === '80' || port === '443')
+        ? path
+        : `http://${hostname}:8787${path}`;
       const response = await fetch(url);
       if (!response.ok) throw new Error(`下载失败: ${response.status}`);
 
       const blob = await response.blob();
-      const downloadUrl = window.URL.createObjectURL(blob);
+      const blobUrl = window.URL.createObjectURL(blob);
       const a = document.createElement('a');
-      a.href = downloadUrl;
+      a.href = blobUrl;
       a.download = 'download';
       document.body.appendChild(a);
       a.click();
       document.body.removeChild(a);
-      window.URL.revokeObjectURL(downloadUrl);
+      window.URL.revokeObjectURL(blobUrl);
     } catch (error) {
       console.error('下载错误:', error);
       alert(`下载失败: ${error.message}`);
@@ -233,7 +237,7 @@ if (typeof window !== 'undefined') {
 
 <ClientOnly>
   <div class="tree-container">
-    <FileTree :data="treeData" />
+    <FileTree :data="treeData" :courseDownloadUrl="courseDownloadUrl" />
   </div>
 </ClientOnly>
 

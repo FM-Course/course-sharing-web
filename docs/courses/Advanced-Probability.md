@@ -13,31 +13,12 @@ editLink: false
 ::: tip 下载说明
 - 点击文件旁边的 **"下载"** 按钮下载单个文件
 - 点击文件夹旁边的 **"下载文件夹"** 按钮下载整个文件夹（ZIP格式）
-- CloudFlare 的云服务在国内可能访问不畅，建议搭配科学上网食用本项目
 :::
 
 <script setup>
 import { reactive, onMounted } from 'vue'
 
 const treeData = reactive([
-  {
-    "name": "Advanced-Probability.pdf",
-    "type": "file",
-    "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Advanced-Probability/Advanced-Probability.pdf",
-    "downloadText": "下载 Advanced-Probability.pdf"
-  },
-  {
-    "name": "AP_Chap-0_Introduction.pdf",
-    "type": "file",
-    "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Advanced-Probability/AP_Chap-0_Introduction.pdf",
-    "downloadText": "下载 AP_Chap-0_Introduction.pdf"
-  },
-  {
-    "name": "Appendix.pdf",
-    "type": "file",
-    "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Advanced-Probability/Appendix.pdf",
-    "downloadText": "下载 Appendix.pdf"
-  },
   {
     "name": "Assignments-25fall",
     "type": "directory",
@@ -46,77 +27,77 @@ const treeData = reactive([
       {
         "name": "Assignment-1.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Advanced-Probability/Assignments-25fall/Assignment-1.pdf",
+        "downloadUrl": "/file/Advanced-Probability/Assignments-25fall/Assignment-1.pdf",
         "downloadText": "下载 Assignment-1.pdf"
       },
       {
         "name": "Assignment-2.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Advanced-Probability/Assignments-25fall/Assignment-2.pdf",
+        "downloadUrl": "/file/Advanced-Probability/Assignments-25fall/Assignment-2.pdf",
         "downloadText": "下载 Assignment-2.pdf"
       },
       {
         "name": "Assignment-3.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Advanced-Probability/Assignments-25fall/Assignment-3.pdf",
+        "downloadUrl": "/file/Advanced-Probability/Assignments-25fall/Assignment-3.pdf",
         "downloadText": "下载 Assignment-3.pdf"
       },
       {
         "name": "Assignment-4.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Advanced-Probability/Assignments-25fall/Assignment-4.pdf",
+        "downloadUrl": "/file/Advanced-Probability/Assignments-25fall/Assignment-4.pdf",
         "downloadText": "下载 Assignment-4.pdf"
       },
       {
         "name": "Assignment-5.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Advanced-Probability/Assignments-25fall/Assignment-5.pdf",
+        "downloadUrl": "/file/Advanced-Probability/Assignments-25fall/Assignment-5.pdf",
         "downloadText": "下载 Assignment-5.pdf"
       },
       {
         "name": "Assignment-6.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Advanced-Probability/Assignments-25fall/Assignment-6.pdf",
+        "downloadUrl": "/file/Advanced-Probability/Assignments-25fall/Assignment-6.pdf",
         "downloadText": "下载 Assignment-6.pdf"
       },
       {
         "name": "Solution-1.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Advanced-Probability/Assignments-25fall/Solution-1.pdf",
+        "downloadUrl": "/file/Advanced-Probability/Assignments-25fall/Solution-1.pdf",
         "downloadText": "下载 Solution-1.pdf"
       },
       {
         "name": "Solution-2.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Advanced-Probability/Assignments-25fall/Solution-2.pdf",
+        "downloadUrl": "/file/Advanced-Probability/Assignments-25fall/Solution-2.pdf",
         "downloadText": "下载 Solution-2.pdf"
       },
       {
         "name": "Solution-3.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Advanced-Probability/Assignments-25fall/Solution-3.pdf",
+        "downloadUrl": "/file/Advanced-Probability/Assignments-25fall/Solution-3.pdf",
         "downloadText": "下载 Solution-3.pdf"
       },
       {
         "name": "Solution-4.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Advanced-Probability/Assignments-25fall/Solution-4.pdf",
+        "downloadUrl": "/file/Advanced-Probability/Assignments-25fall/Solution-4.pdf",
         "downloadText": "下载 Solution-4.pdf"
       },
       {
         "name": "Solution-5.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Advanced-Probability/Assignments-25fall/Solution-5.pdf",
+        "downloadUrl": "/file/Advanced-Probability/Assignments-25fall/Solution-5.pdf",
         "downloadText": "下载 Solution-5.pdf"
       },
       {
         "name": "Solution-6.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Advanced-Probability/Assignments-25fall/Solution-6.pdf",
+        "downloadUrl": "/file/Advanced-Probability/Assignments-25fall/Solution-6.pdf",
         "downloadText": "下载 Solution-6.pdf"
       }
     ],
-    "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Advanced-Probability/Assignments-25fall/",
+    "downloadUrl": "/folder/Advanced-Probability/Assignments-25fall",
     "downloadText": "下载整个 Assignments-25fall 文件夹 (ZIP格式)"
   },
   {
@@ -127,55 +108,78 @@ const treeData = reactive([
       {
         "name": "Quiz-1.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Advanced-Probability/Quizs-25fall/Quiz-1.pdf",
+        "downloadUrl": "/file/Advanced-Probability/Quizs-25fall/Quiz-1.pdf",
         "downloadText": "下载 Quiz-1.pdf"
       },
       {
         "name": "Quiz-2.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Advanced-Probability/Quizs-25fall/Quiz-2.pdf",
+        "downloadUrl": "/file/Advanced-Probability/Quizs-25fall/Quiz-2.pdf",
         "downloadText": "下载 Quiz-2.pdf"
       },
       {
         "name": "Quiz-3.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Advanced-Probability/Quizs-25fall/Quiz-3.pdf",
+        "downloadUrl": "/file/Advanced-Probability/Quizs-25fall/Quiz-3.pdf",
         "downloadText": "下载 Quiz-3.pdf"
       },
       {
         "name": "solution-to-quiz-2.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Advanced-Probability/Quizs-25fall/solution-to-quiz-2.pdf",
+        "downloadUrl": "/file/Advanced-Probability/Quizs-25fall/solution-to-quiz-2.pdf",
         "downloadText": "下载 solution-to-quiz-2.pdf"
       },
       {
         "name": "Solution-to-Quiz3.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Advanced-Probability/Quizs-25fall/Solution-to-Quiz3.pdf",
+        "downloadUrl": "/file/Advanced-Probability/Quizs-25fall/Solution-to-Quiz3.pdf",
         "downloadText": "下载 Solution-to-Quiz3.pdf"
       }
     ],
-    "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Advanced-Probability/Quizs-25fall/",
+    "downloadUrl": "/folder/Advanced-Probability/Quizs-25fall",
     "downloadText": "下载整个 Quizs-25fall 文件夹 (ZIP格式)"
+  },
+  {
+    "name": "Advanced-Probability.pdf",
+    "type": "file",
+    "downloadUrl": "/file/Advanced-Probability/Advanced-Probability.pdf",
+    "downloadText": "下载 Advanced-Probability.pdf"
+  },
+  {
+    "name": "AP_Chap-0_Introduction.pdf",
+    "type": "file",
+    "downloadUrl": "/file/Advanced-Probability/AP_Chap-0_Introduction.pdf",
+    "downloadText": "下载 AP_Chap-0_Introduction.pdf"
+  },
+  {
+    "name": "Appendix.pdf",
+    "type": "file",
+    "downloadUrl": "/file/Advanced-Probability/Appendix.pdf",
+    "downloadText": "下载 Appendix.pdf"
   }
 ])
+const courseDownloadUrl = '/folder/Advanced-Probability'
 
 // 添加全局下载函数，方便调试
 if (typeof window !== 'undefined') {
-  window.downloadFile = async (url) => {
+  window.downloadFile = async (path) => {
     try {
+      const { hostname, port } = window.location;
+      const url = (!port || port === '80' || port === '443')
+        ? path
+        : `http://${hostname}:8787${path}`;
       const response = await fetch(url);
       if (!response.ok) throw new Error(`下载失败: ${response.status}`);
 
       const blob = await response.blob();
-      const downloadUrl = window.URL.createObjectURL(blob);
+      const blobUrl = window.URL.createObjectURL(blob);
       const a = document.createElement('a');
-      a.href = downloadUrl;
+      a.href = blobUrl;
       a.download = 'download';
       document.body.appendChild(a);
       a.click();
       document.body.removeChild(a);
-      window.URL.revokeObjectURL(downloadUrl);
+      window.URL.revokeObjectURL(blobUrl);
     } catch (error) {
       console.error('下载错误:', error);
       alert(`下载失败: ${error.message}`);
@@ -186,7 +190,7 @@ if (typeof window !== 'undefined') {
 
 <ClientOnly>
   <div class="tree-container">
-    <FileTree :data="treeData" />
+    <FileTree :data="treeData" :courseDownloadUrl="courseDownloadUrl" />
   </div>
 </ClientOnly>
 

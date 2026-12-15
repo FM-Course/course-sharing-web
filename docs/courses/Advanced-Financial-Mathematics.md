@@ -12,7 +12,6 @@ editLink: false
 ::: tip 下载说明
 - 点击文件旁边的 **"下载"** 按钮下载单个文件
 - 点击文件夹旁边的 **"下载文件夹"** 按钮下载整个文件夹（ZIP格式）
-- CloudFlare 的云服务在国内可能访问不畅，建议搭配科学上网食用本项目
 :::
 
 <script setup>
@@ -27,65 +26,65 @@ const treeData = reactive([
       {
         "name": "FM2_A1_Sol.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Advanced-Financial-Mathematics/Assignments-2025spring/FM2_A1_Sol.pdf",
+        "downloadUrl": "/file/Advanced-Financial-Mathematics/Assignments-2025spring/FM2_A1_Sol.pdf",
         "downloadText": "下载 FM2_A1_Sol.pdf"
       },
       {
         "name": "FM2_A1.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Advanced-Financial-Mathematics/Assignments-2025spring/FM2_A1.pdf",
+        "downloadUrl": "/file/Advanced-Financial-Mathematics/Assignments-2025spring/FM2_A1.pdf",
         "downloadText": "下载 FM2_A1.pdf"
       },
       {
         "name": "FM2_A2_Sol.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Advanced-Financial-Mathematics/Assignments-2025spring/FM2_A2_Sol.pdf",
+        "downloadUrl": "/file/Advanced-Financial-Mathematics/Assignments-2025spring/FM2_A2_Sol.pdf",
         "downloadText": "下载 FM2_A2_Sol.pdf"
       },
       {
         "name": "FM2_A2.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Advanced-Financial-Mathematics/Assignments-2025spring/FM2_A2.pdf",
+        "downloadUrl": "/file/Advanced-Financial-Mathematics/Assignments-2025spring/FM2_A2.pdf",
         "downloadText": "下载 FM2_A2.pdf"
       },
       {
         "name": "FM2_A3_Sol.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Advanced-Financial-Mathematics/Assignments-2025spring/FM2_A3_Sol.pdf",
+        "downloadUrl": "/file/Advanced-Financial-Mathematics/Assignments-2025spring/FM2_A3_Sol.pdf",
         "downloadText": "下载 FM2_A3_Sol.pdf"
       },
       {
         "name": "FM2_A3.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Advanced-Financial-Mathematics/Assignments-2025spring/FM2_A3.pdf",
+        "downloadUrl": "/file/Advanced-Financial-Mathematics/Assignments-2025spring/FM2_A3.pdf",
         "downloadText": "下载 FM2_A3.pdf"
       },
       {
         "name": "FM2_A4_Sol.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Advanced-Financial-Mathematics/Assignments-2025spring/FM2_A4_Sol.pdf",
+        "downloadUrl": "/file/Advanced-Financial-Mathematics/Assignments-2025spring/FM2_A4_Sol.pdf",
         "downloadText": "下载 FM2_A4_Sol.pdf"
       },
       {
         "name": "FM2_A4.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Advanced-Financial-Mathematics/Assignments-2025spring/FM2_A4.pdf",
+        "downloadUrl": "/file/Advanced-Financial-Mathematics/Assignments-2025spring/FM2_A4.pdf",
         "downloadText": "下载 FM2_A4.pdf"
       },
       {
         "name": "FM2_A5_Sol.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Advanced-Financial-Mathematics/Assignments-2025spring/FM2_A5_Sol.pdf",
+        "downloadUrl": "/file/Advanced-Financial-Mathematics/Assignments-2025spring/FM2_A5_Sol.pdf",
         "downloadText": "下载 FM2_A5_Sol.pdf"
       },
       {
         "name": "FM2_A5.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Advanced-Financial-Mathematics/Assignments-2025spring/FM2_A5.pdf",
+        "downloadUrl": "/file/Advanced-Financial-Mathematics/Assignments-2025spring/FM2_A5.pdf",
         "downloadText": "下载 FM2_A5.pdf"
       }
     ],
-    "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Advanced-Financial-Mathematics/Assignments-2025spring/",
+    "downloadUrl": "/folder/Advanced-Financial-Mathematics/Assignments-2025spring",
     "downloadText": "下载整个 Assignments-2025spring 文件夹 (ZIP格式)"
   },
   {
@@ -96,43 +95,48 @@ const treeData = reactive([
       {
         "name": "midterm-AFM.pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Advanced-Financial-Mathematics/exam-2025spring/midterm-AFM.pdf",
+        "downloadUrl": "/file/Advanced-Financial-Mathematics/exam-2025spring/midterm-AFM.pdf",
         "downloadText": "下载 midterm-AFM.pdf"
       },
       {
         "name": "midterm-sol-(1).pdf",
         "type": "file",
-        "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Advanced-Financial-Mathematics/exam-2025spring/midterm-sol-(1).pdf",
+        "downloadUrl": "/file/Advanced-Financial-Mathematics/exam-2025spring/midterm-sol-(1).pdf",
         "downloadText": "下载 midterm-sol-(1).pdf"
       }
     ],
-    "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Advanced-Financial-Mathematics/exam-2025spring/",
+    "downloadUrl": "/folder/Advanced-Financial-Mathematics/exam-2025spring",
     "downloadText": "下载整个 exam-2025spring 文件夹 (ZIP格式)"
   },
   {
     "name": "刘学长的notes.pdf",
     "type": "file",
-    "downloadUrl": "https://course-sharing-download.fm-course.workers.dev/download/Advanced-Financial-Mathematics/%E5%88%98%E5%AD%A6%E9%95%BF%E7%9A%84notes.pdf",
+    "downloadUrl": "/file/Advanced-Financial-Mathematics/%E5%88%98%E5%AD%A6%E9%95%BF%E7%9A%84notes.pdf",
     "downloadText": "下载 刘学长的notes.pdf"
   }
 ])
+const courseDownloadUrl = '/folder/Advanced-Financial-Mathematics'
 
 // 添加全局下载函数，方便调试
 if (typeof window !== 'undefined') {
-  window.downloadFile = async (url) => {
+  window.downloadFile = async (path) => {
     try {
+      const { hostname, port } = window.location;
+      const url = (!port || port === '80' || port === '443')
+        ? path
+        : `http://${hostname}:8787${path}`;
       const response = await fetch(url);
       if (!response.ok) throw new Error(`下载失败: ${response.status}`);
 
       const blob = await response.blob();
-      const downloadUrl = window.URL.createObjectURL(blob);
+      const blobUrl = window.URL.createObjectURL(blob);
       const a = document.createElement('a');
-      a.href = downloadUrl;
+      a.href = blobUrl;
       a.download = 'download';
       document.body.appendChild(a);
       a.click();
       document.body.removeChild(a);
-      window.URL.revokeObjectURL(downloadUrl);
+      window.URL.revokeObjectURL(blobUrl);
     } catch (error) {
       console.error('下载错误:', error);
       alert(`下载失败: ${error.message}`);
@@ -143,7 +147,7 @@ if (typeof window !== 'undefined') {
 
 <ClientOnly>
   <div class="tree-container">
-    <FileTree :data="treeData" />
+    <FileTree :data="treeData" :courseDownloadUrl="courseDownloadUrl" />
   </div>
 </ClientOnly>
 

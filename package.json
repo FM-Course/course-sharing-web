@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "dev": "node scripts/generate-structure.js --debug && vitepress dev docs-debug",
+    "dev": "node scripts/generate-structure.js && vitepress dev docs --host 0.0.0.0",
     "build": "vitepress build docs",
     "preview": "vitepress preview docs",
     "generate": "node scripts/generate-structure.js",
