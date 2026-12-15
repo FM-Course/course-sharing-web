@@ -1,10 +1,14 @@
 import { defineConfig } from 'vitepress'
 import fs from 'fs'
 import path from 'path'
+import { fileURLToPath } from 'url'
 
-// 从合并后的 manifest.json 读取课程信息
+const __dirname = path.dirname(fileURLToPath(import.meta.url))
+const DEFAULT_MANIFEST_PATH = path.resolve(__dirname, '../../../build-data/manifest.json')
+
+// 从合并后的 manifest.json 读取课程信息（默认读取项目根目录 build-data/，可用 CONTENT_MANIFEST_PATH 覆盖）
 function readCourseInfo() {
-  const manifestPath = path.join(__dirname, 'public/manifest.json')
+  const manifestPath = path.resolve(process.env.CONTENT_MANIFEST_PATH || DEFAULT_MANIFEST_PATH)
   try {
     const data = fs.readFileSync(manifestPath, 'utf8')
     const manifest = JSON.parse(data)

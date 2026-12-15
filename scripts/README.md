@@ -4,7 +4,7 @@
 
 ### `generate-structure.js`
 前端页面生成脚本，负责：
-1. 读取 `docs/.vitepress/public/manifest.json`（合并后的文件树 + 课程元数据）
+1. 读取外部 `manifest.json`（默认 `../build-data/manifest.json`，可通过 `CONTENT_MANIFEST_PATH` 环境变量或 `--manifest` 参数指定）
 2. 使用 `docs/.vitepress/templates/course_template.md` 模板生成每门课程页面（`docs/courses/<Course>.md`）
 3. 生成课程列表页 `docs/courses/index.md`
 4. 生成分类索引页 `docs/courses/categories.md`
@@ -29,8 +29,7 @@ frontend/
 ├── docs/
 │   ├── .vitepress/
 │   │   ├── config.js              # 读取 manifest.json 生成导航与侧边栏
-│   │   ├── public/
-│   │   │   └── manifest.json      # 文件树 + 课程元数据（自动生成）
+│   │   ├── public/                # 静态资源（manifest.json 不放在此处）
 │   │   ├── templates/
 │   │   │   └── course_template.md # 课程页面模板
 │   │   └── theme/
@@ -45,9 +44,11 @@ frontend/
 
 ## 数据源
 
-- **`docs/.vitepress/public/manifest.json`**
+- **`../build-data/manifest.json`**（项目根目录，不进入 git）
   - 由根目录 `npm run content:scan`（`update/scripts/update-frontend-info.js`）生成
   - 包含课程文件树（含文件大小、预打包信息）与课程元数据（title/name、code、category、rank、comment）
+  - 前端生成的 `docs/courses/*.md` 已被 `.gitignore` 忽略，不再进入 git 仓库
+  - 可运行 `node scripts/generate-structure.js --manifest /path/to/manifest.json --output-dir /tmp/courses` 指定路径
   - 不再使用 `course-info.json`、`comments.json`、`metadata/` 目录或旧的 `manifest.py` 脚本
 
 ## 模板占位符

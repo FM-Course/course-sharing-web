@@ -156,9 +156,9 @@ dist/
 build/
 out/
 
-# Generated files (except those that should be tracked)
-# Note: docs/courses/ and docs/categories/ are generated but should be tracked
-# as they are part of the documentation
+# Generated content files (built from external manifest.json / content data)
+docs/.vitepress/public/manifest.json
+docs/courses/*.md
 
 # Log files
 *.log

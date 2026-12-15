@@ -4,6 +4,9 @@ import { fileURLToPath } from 'url';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
+const FRONTEND_ROOT = path.resolve(__dirname, '..');
+const DOCS_DIR = path.join(FRONTEND_ROOT, 'docs');
+const DEFAULT_MANIFEST_PATH = path.resolve(FRONTEND_ROOT, '..', 'build-data', 'manifest.json');
 
 // 保留文件列表（不会被清理的非课程 .md 文件）
 const PRESERVED_FILES = new Set([
@@ -175,7 +178,7 @@ function generateCoursesListPage(allCourses, coursesByCategory, outputDir) {
  * 生成分类索引页面
  */
 function generateCategoryIndexPage(coursesByCategory, outputDir) {
-  const categoriesDir = path.join(outputDir, '../courses');
+  const categoriesDir = outputDir;
   if (!fs.existsSync(categoriesDir)) {
     fs.mkdirSync(categoriesDir, { recursive: true });
   }
@@ -291,17 +294,45 @@ function cleanStaleCourseFiles(outputDir, manifest) {
 }
 
 /**
+ * 解析命令行参数
+ */
+function parseArgs(argv = process.argv.slice(2)) {
+  const options = {
+    manifestPath: process.env.CONTENT_MANIFEST_PATH || DEFAULT_MANIFEST_PATH,
+    outputDir: process.env.GENERATED_COURSES_DIR || path.join(DOCS_DIR, 'courses'),
+    templatePath: path.join(DOCS_DIR, '.vitepress', 'templates', 'course_template.md')
+  };
+
+  for (let i = 0; i < argv.length; i++) {
+    const arg = argv[i];
+    if (arg === '--manifest' && i + 1 < argv.length) {
+      options.manifestPath = path.resolve(argv[++i]);
+    } else if (arg === '--output-dir' && i + 1 < argv.length) {
+      options.outputDir = path.resolve(argv[++i]);
+    }
+  }
+
+  options.manifestPath = path.resolve(options.manifestPath);
+  options.outputDir = path.resolve(options.outputDir);
+  options.templatePath = path.resolve(options.templatePath);
+  return options;
+}
+
+/**
  * 主函数
  */
-async function main() {
+async function main(options = parseArgs()) {
   console.log('Starting generation process...');
 
-  const docsDir = 'docs';
-  console.log(`使用文档目录: ${docsDir}`);
+  const { manifestPath, outputDir, templatePath } = options;
+  console.log(`Manifest: ${manifestPath}`);
+  console.log(`课程页面输出目录: ${outputDir}`);
 
-  const manifestPath = path.join(__dirname, `../${docsDir}/.vitepress/public/manifest.json`);
-  const outputDir = path.join(__dirname, `../${docsDir}/courses`);
-  const templatePath = path.join(__dirname, `../${docsDir}/.vitepress/templates/course_template.md`);
+  if (!fs.existsSync(manifestPath)) {
+    console.error(`Manifest 不存在: ${manifestPath}`);
+    console.error('请先在项目根目录运行 npm run content:scan，或通过 CONTENT_MANIFEST_PATH / --manifest 指定 manifest.json');
+    process.exit(1);
+  }
 
   if (!fs.existsSync(outputDir)) {
     fs.mkdirSync(outputDir, { recursive: true });
@@ -350,7 +381,7 @@ async function main() {
     console.log(`- Generated ${structureList.length} course pages from template`);
     console.log(`- Processed ${allCourses.length} courses from manifest`);
     console.log(`- Generated courses list page: ${path.join(outputDir, 'index.md')}`);
-    console.log(`- Generated category index page: ${path.join(outputDir, '../courses/categories.md')}`);
+    console.log(`- Generated category index page: ${path.join(outputDir, 'categories.md')}`);
 
   } catch (error) {
     console.error('Error during generation:', error);
@@ -363,6 +394,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
 }
 
 export {
+  parseArgs,
   manifestToJson,
   buildTreeNodes,
   writeMarkdown,
