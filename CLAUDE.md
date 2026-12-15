@@ -99,4 +99,4 @@ To update course content or metadata:
    ```
    Or run `cd admin && npm run dev` and use the admin panel's update button (runs the same pipeline via API).
 
-Note: `update/scripts/update-all.sh` and the R2 upload scripts are deprecated and no longer used.
+Course content and build state live outside the frontend repository; content updates are built into `frontend/docs/courses/` from `build-data/state/`.
