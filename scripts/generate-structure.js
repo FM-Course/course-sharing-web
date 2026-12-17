@@ -47,6 +47,27 @@ const PRESERVED_FILES = new Set([
   '选课攻略.md'
 ]);
 
+// 可编辑站点页面的默认模板（仅当目标文件不存在时复制，不覆盖服务器上的已有内容）
+const DEFAULT_SITE_PAGES = [
+  { template: 'index.md', target: 'index.md' },
+  { template: 'guide.md', target: 'guide/index.md' },
+  { template: 'contribute.md', target: 'contribute/index.md' },
+  { template: 'thanks.md', target: 'thanks/index.md' }
+];
+
+function ensureDefaultSitePages() {
+  const pagesTemplateDir = path.join(DOCS_DIR, '.vitepress', 'templates', 'pages');
+  for (const { template, target } of DEFAULT_SITE_PAGES) {
+    const targetPath = path.join(DOCS_DIR, target);
+    if (fs.existsSync(targetPath)) continue;
+    const templatePath = path.join(pagesTemplateDir, template);
+    if (!fs.existsSync(templatePath)) continue;
+    fs.mkdirSync(path.dirname(targetPath), { recursive: true });
+    fs.copyFileSync(templatePath, targetPath);
+    console.log(`Created missing site page from template: ${target}`);
+  }
+}
+
 // 下载路径前缀（运行时由前端组件替换为正确的 host:port）
 const FILE_PREFIX = '/file/';
 const FOLDER_PREFIX = '/folder/';
@@ -371,6 +392,8 @@ async function main(options = parseArgs()) {
   if (!fs.existsSync(outputDir)) {
     fs.mkdirSync(outputDir, { recursive: true });
   }
+
+  ensureDefaultSitePages();
 
   try {
     // 1. 读取拆分的 state（index + 单课程 JSON）

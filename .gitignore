@@ -160,6 +160,12 @@ out/
 docs/.vitepress/public/manifest.json
 docs/courses/*.md
 
+# Editable site pages (server-side content is the source of truth)
+docs/index.md
+docs/guide/index.md
+docs/contribute/index.md
+docs/thanks/index.md
+
 # Log files
 *.log
 
